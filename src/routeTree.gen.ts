@@ -10,33 +10,206 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as AcademyIndexRouteImport } from './routes/academy/index'
+import { Route as IndustriesIndexRouteImport } from './routes/industries/index'
+import { Route as IndustriesSlugRouteImport } from './routes/industries/$slug'
+import { Route as KnowledgeCentreIndexRouteImport } from './routes/knowledge-centre/index'
+import { Route as KnowledgeCentreSlugRouteImport } from './routes/knowledge-centre/$slug'
+import { Route as LocationsIndexRouteImport } from './routes/locations/index'
+import { Route as LocationsSlugRouteImport } from './routes/locations/$slug'
+import { Route as ServicesIndexRouteImport } from './routes/services/index'
+import { Route as ServicesSlugRouteImport } from './routes/services/$slug'
+import { Route as AcademySlugIndexRouteImport } from './routes/academy/$slug/index'
+import { Route as AcademySlugRegisterRouteImport } from './routes/academy/$slug/register'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademyIndexRoute = AcademyIndexRouteImport.update({
+  id: '/academy/',
+  path: '/academy/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesIndexRoute = IndustriesIndexRouteImport.update({
+  id: '/industries/',
+  path: '/industries/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesSlugRoute = IndustriesSlugRouteImport.update({
+  id: '/industries/$slug',
+  path: '/industries/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KnowledgeCentreIndexRoute = KnowledgeCentreIndexRouteImport.update({
+  id: '/knowledge-centre/',
+  path: '/knowledge-centre/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const KnowledgeCentreSlugRoute = KnowledgeCentreSlugRouteImport.update({
+  id: '/knowledge-centre/$slug',
+  path: '/knowledge-centre/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsIndexRoute = LocationsIndexRouteImport.update({
+  id: '/locations/',
+  path: '/locations/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocationsSlugRoute = LocationsSlugRouteImport.update({
+  id: '/locations/$slug',
+  path: '/locations/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesIndexRoute = ServicesIndexRouteImport.update({
+  id: '/services/',
+  path: '/services/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesSlugRoute = ServicesSlugRouteImport.update({
+  id: '/services/$slug',
+  path: '/services/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademySlugIndexRoute = AcademySlugIndexRouteImport.update({
+  id: '/academy/$slug/',
+  path: '/academy/$slug/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AcademySlugRegisterRoute = AcademySlugRegisterRouteImport.update({
+  id: '/academy/$slug/register',
+  path: '/academy/$slug/register',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
+  '/knowledge-centre/$slug': typeof KnowledgeCentreSlugRoute
+  '/locations/$slug': typeof LocationsSlugRoute
+  '/services/$slug': typeof ServicesSlugRoute
+  '/academy/': typeof AcademyIndexRoute
+  '/industries/': typeof IndustriesIndexRoute
+  '/knowledge-centre/': typeof KnowledgeCentreIndexRoute
+  '/locations/': typeof LocationsIndexRoute
+  '/services/': typeof ServicesIndexRoute
+  '/academy/$slug/register': typeof AcademySlugRegisterRoute
+  '/academy/$slug/': typeof AcademySlugIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
+  '/knowledge-centre/$slug': typeof KnowledgeCentreSlugRoute
+  '/locations/$slug': typeof LocationsSlugRoute
+  '/services/$slug': typeof ServicesSlugRoute
+  '/academy': typeof AcademyIndexRoute
+  '/industries': typeof IndustriesIndexRoute
+  '/knowledge-centre': typeof KnowledgeCentreIndexRoute
+  '/locations': typeof LocationsIndexRoute
+  '/services': typeof ServicesIndexRoute
+  '/academy/$slug/register': typeof AcademySlugRegisterRoute
+  '/academy/$slug': typeof AcademySlugIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/contact': typeof ContactRoute
+  '/industries/$slug': typeof IndustriesSlugRoute
+  '/knowledge-centre/$slug': typeof KnowledgeCentreSlugRoute
+  '/locations/$slug': typeof LocationsSlugRoute
+  '/services/$slug': typeof ServicesSlugRoute
+  '/academy/': typeof AcademyIndexRoute
+  '/industries/': typeof IndustriesIndexRoute
+  '/knowledge-centre/': typeof KnowledgeCentreIndexRoute
+  '/locations/': typeof LocationsIndexRoute
+  '/services/': typeof ServicesIndexRoute
+  '/academy/$slug/register': typeof AcademySlugRegisterRoute
+  '/academy/$slug/': typeof AcademySlugIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/industries/$slug'
+    | '/knowledge-centre/$slug'
+    | '/locations/$slug'
+    | '/services/$slug'
+    | '/academy/'
+    | '/industries/'
+    | '/knowledge-centre/'
+    | '/locations/'
+    | '/services/'
+    | '/academy/$slug/register'
+    | '/academy/$slug/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/industries/$slug'
+    | '/knowledge-centre/$slug'
+    | '/locations/$slug'
+    | '/services/$slug'
+    | '/academy'
+    | '/industries'
+    | '/knowledge-centre'
+    | '/locations'
+    | '/services'
+    | '/academy/$slug/register'
+    | '/academy/$slug'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/contact'
+    | '/industries/$slug'
+    | '/knowledge-centre/$slug'
+    | '/locations/$slug'
+    | '/services/$slug'
+    | '/academy/'
+    | '/industries/'
+    | '/knowledge-centre/'
+    | '/locations/'
+    | '/services/'
+    | '/academy/$slug/register'
+    | '/academy/$slug/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  ContactRoute: typeof ContactRoute
+  IndustriesSlugRoute: typeof IndustriesSlugRoute
+  KnowledgeCentreSlugRoute: typeof KnowledgeCentreSlugRoute
+  LocationsSlugRoute: typeof LocationsSlugRoute
+  ServicesSlugRoute: typeof ServicesSlugRoute
+  AcademyIndexRoute: typeof AcademyIndexRoute
+  IndustriesIndexRoute: typeof IndustriesIndexRoute
+  KnowledgeCentreIndexRoute: typeof KnowledgeCentreIndexRoute
+  LocationsIndexRoute: typeof LocationsIndexRoute
+  ServicesIndexRoute: typeof ServicesIndexRoute
+  AcademySlugRegisterRoute: typeof AcademySlugRegisterRoute
+  AcademySlugIndexRoute: typeof AcademySlugIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +221,115 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academy/': {
+      id: '/academy/'
+      path: '/academy'
+      fullPath: '/academy/'
+      preLoaderRoute: typeof AcademyIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/': {
+      id: '/industries/'
+      path: '/industries'
+      fullPath: '/industries/'
+      preLoaderRoute: typeof IndustriesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/$slug': {
+      id: '/industries/$slug'
+      path: '/industries/$slug'
+      fullPath: '/industries/$slug'
+      preLoaderRoute: typeof IndustriesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/knowledge-centre/': {
+      id: '/knowledge-centre/'
+      path: '/knowledge-centre'
+      fullPath: '/knowledge-centre/'
+      preLoaderRoute: typeof KnowledgeCentreIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/knowledge-centre/$slug': {
+      id: '/knowledge-centre/$slug'
+      path: '/knowledge-centre/$slug'
+      fullPath: '/knowledge-centre/$slug'
+      preLoaderRoute: typeof KnowledgeCentreSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/': {
+      id: '/locations/'
+      path: '/locations'
+      fullPath: '/locations/'
+      preLoaderRoute: typeof LocationsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locations/$slug': {
+      id: '/locations/$slug'
+      path: '/locations/$slug'
+      fullPath: '/locations/$slug'
+      preLoaderRoute: typeof LocationsSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/': {
+      id: '/services/'
+      path: '/services'
+      fullPath: '/services/'
+      preLoaderRoute: typeof ServicesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/$slug': {
+      id: '/services/$slug'
+      path: '/services/$slug'
+      fullPath: '/services/$slug'
+      preLoaderRoute: typeof ServicesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academy/$slug/': {
+      id: '/academy/$slug/'
+      path: '/academy/$slug'
+      fullPath: '/academy/$slug/'
+      preLoaderRoute: typeof AcademySlugIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/academy/$slug/register': {
+      id: '/academy/$slug/register'
+      path: '/academy/$slug/register'
+      fullPath: '/academy/$slug/register'
+      preLoaderRoute: typeof AcademySlugRegisterRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  ContactRoute: ContactRoute,
+  IndustriesSlugRoute: IndustriesSlugRoute,
+  KnowledgeCentreSlugRoute: KnowledgeCentreSlugRoute,
+  LocationsSlugRoute: LocationsSlugRoute,
+  ServicesSlugRoute: ServicesSlugRoute,
+  AcademyIndexRoute: AcademyIndexRoute,
+  IndustriesIndexRoute: IndustriesIndexRoute,
+  KnowledgeCentreIndexRoute: KnowledgeCentreIndexRoute,
+  LocationsIndexRoute: LocationsIndexRoute,
+  ServicesIndexRoute: ServicesIndexRoute,
+  AcademySlugRegisterRoute: AcademySlugRegisterRoute,
+  AcademySlugIndexRoute: AcademySlugIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

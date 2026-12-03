@@ -1,0 +1,335 @@
+[
+ {
+  "slug": "agriculture",
+  "title": "Agriculture",
+  "subtitle": "HSE, environmental, pest control and facility management services for agricultural operations and agribusinesses.",
+  "aboutHeading": "How We Serve the Agriculture Industry",
+  "about": [
+   "Agricultural operations and agribusinesses face pest management, environmental compliance, and worker safety challenges. Worldison provides HSE consultancy and training for farm workers, environmental services, pest control for storage and processing facilities, cleaning and facility management for agricultural buildings, fire safety, and PPE supply for agricultural workers.",
+   "We help agricultural businesses maintain compliance, protect stored produce from pest damage, and ensure safe working conditions across operations in Edo State, Delta State and the wider South-South region."
+  ],
+  "servicesHeading": "Services for Agriculture",
+  "services": [
+   "HSE Consultancy & Training",
+   "Environmental Services",
+   "Pest Control for Storage Facilities",
+   "Cleaning & Facility Management",
+   "Fire Safety",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Agriculture?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Agriculture"
+ },
+ {
+  "slug": "aviation",
+  "title": "Aviation",
+  "subtitle": "HSE, environmental, cleaning, pest control and PPE services for aviation facilities and airport-adjacent operations.",
+  "aboutHeading": "How We Serve the Aviation Industry",
+  "about": [
+   "Aviation facilities operate under strict safety, security, and environmental standards. Worldison provides HSE consultancy and training, environmental services, specialised cleaning of airport-adjacent facilities, fumigation and pest control to meet aviation standards, fire safety systems, and PPE supply for ground handling and facility staff.",
+   "We help aviation operators and airport-adjacent businesses maintain compliance and safe, clean facilities."
+  ],
+  "servicesHeading": "Services for Aviation",
+  "services": [
+   "HSE Consultancy & Training",
+   "Environmental Services",
+   "Specialised Cleaning",
+   "Fumigation & Pest Control",
+   "Fire Safety",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Aviation?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Aviation"
+ },
+ {
+  "slug": "construction",
+  "title": "Construction",
+  "subtitle": "HSE, risk assessment, pest control, post-construction cleaning and PPE services for construction projects across Edo and Delta States.",
+  "aboutHeading": "How We Serve the Construction Industry",
+  "about": [
+   "Construction sites carry significant safety risks and regulatory obligations. Worldison supports construction companies with HSE consultancy, risk assessment and job safety analysis, site safety inspections, HSE training for site workers, post-construction cleaning, fumigation and pest control at sites and camps, fire safety, and PPE supply for workers.",
+   "We help construction projects maintain compliance, reduce incidents, and deliver clean, safe handovers. Our teams can mobilise to project sites across Edo State, Delta State and the wider South-South region."
+  ],
+  "servicesHeading": "Services for Construction",
+  "services": [
+   "HSE Consultancy & Risk Assessment",
+   "Site Safety Inspections",
+   "HSE Training",
+   "Post-Construction Cleaning",
+   "Fumigation & Pest Control",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Construction?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Construction"
+ },
+ {
+  "slug": "education",
+  "title": "Education",
+  "subtitle": "HSE, pest control, cleaning, facility management and fire safety services for schools, universities and educational institutions.",
+  "aboutHeading": "How We Serve the Education Industry",
+  "about": [
+   "Educational institutions must provide safe, clean, and pest-free environments for students, staff, and visitors. Worldison provides HSE consultancy and training, campus cleaning and janitorial services, fumigation and pest control for classrooms, dormitories, and grounds, facility management, fire safety training and equipment, and PPE supply.",
+   "We help schools, universities, and educational institutions maintain hygiene, safety compliance, and pest-free campuses that support a healthy learning environment."
+  ],
+  "servicesHeading": "Services for Education",
+  "services": [
+   "HSE Consultancy & Training",
+   "Campus Cleaning & Janitorial Services",
+   "Fumigation & Pest Control",
+   "Facility Management",
+   "Fire Safety Training & Equipment",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Education?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Education"
+ },
+ {
+  "slug": "government",
+  "title": "Government",
+  "subtitle": "HSE, environmental, pest control, cleaning, facility management and security services for government agencies and public institutions.",
+  "aboutHeading": "How We Serve the Government Industry",
+  "about": [
+   "Government agencies and public institutions require reliable, compliant service providers to maintain safe, clean, and functional facilities. Worldison provides HSE consultancy and training, environmental services, fumigation and pest control, commercial cleaning and janitorial services, facility management, fire safety systems, security support, and PPE supply for government buildings and public institutions.",
+   "We help government agencies maintain compliance, hygiene, and security across public facilities."
+  ],
+  "servicesHeading": "Services for Government",
+  "services": [
+   "HSE Consultancy & Training",
+   "Environmental Services",
+   "Fumigation & Pest Control",
+   "Commercial Cleaning & Janitorial Services",
+   "Facility Management",
+   "Fire Safety",
+   "Security Services",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Government?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Government"
+ },
+ {
+  "slug": "healthcare",
+  "title": "Healthcare",
+  "subtitle": "HSE, environmental, cleaning, pest control and PPE services for hospitals, clinics and healthcare facilities.",
+  "aboutHeading": "How We Serve the Healthcare Industry",
+  "about": [
+   "Healthcare facilities require the highest standards of hygiene, safety, and pest management to protect patients, staff, and visitors. Worldison provides HSE consultancy and training, environmental services and waste management, specialised medical facility cleaning, fumigation and pest control using health-safe methods, fire safety systems, and PPE supply for medical staff.",
+   "We help hospitals, clinics, and healthcare institutions maintain compliance, infection control standards, and safe, hygienic environments."
+  ],
+  "servicesHeading": "Services for Healthcare",
+  "services": [
+   "HSE Consultancy & Training",
+   "Environmental Services & Waste Management",
+   "Specialised Medical Facility Cleaning",
+   "Fumigation & Pest Control",
+   "Fire Safety",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Healthcare?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Healthcare"
+ },
+ {
+  "slug": "hospitality",
+  "title": "Hospitality",
+  "subtitle": "HSE, pest control, cleaning, facility management and fire safety services for hotels, restaurants and hospitality venues.",
+  "aboutHeading": "How We Serve the Hospitality Industry",
+  "about": [
+   "The hospitality industry depends on clean, pest-free, and safe environments to protect guest experience and reputation. Worldison provides HSE consultancy and training, professional cleaning and janitorial services, fumigation and pest control tailored to hospitality venues, facility management, fire safety training and equipment, and PPE supply for staff.",
+   "We help hotels, restaurants, and hospitality venues maintain the hygiene and safety standards that guests expect, with discreet, scheduled service that minimises disruption to operations."
+  ],
+  "servicesHeading": "Services for Hospitality",
+  "services": [
+   "HSE Consultancy & Training",
+   "Professional Cleaning & Janitorial Services",
+   "Fumigation & Pest Control",
+   "Facility Management",
+   "Fire Safety Training & Equipment",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Hospitality?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Hospitality"
+ },
+ {
+  "slug": "hotels",
+  "title": "Hotels",
+  "subtitle": "Specialised pest control, cleaning, HSE and fire safety services for hotels of all sizes across Edo and Delta States.",
+  "aboutHeading": "How We Serve the Hotels Industry",
+  "about": [
+   "Hotels face unique pest control and hygiene challenges due to high guest turnover, food service areas, and the need for discreet, effective treatment. Worldison provides hotel-specific fumigation and pest control (including bedbug, cockroach, and rodent management), deep cleaning and janitorial services, HSE and food safety consultancy, fire safety training and equipment, and facility management.",
+   "Our hotel pest control programmes are designed to be discreet and scheduled around guest occupancy, with preventive treatments that maintain a pest-free environment without disrupting the guest experience."
+  ],
+  "servicesHeading": "Services for Hotels",
+  "services": [
+   "Hotel Pest Control (Bedbugs, Cockroaches, Rodents)",
+   "Deep Cleaning & Janitorial Services",
+   "HSE & Food Safety Consultancy",
+   "Fire Safety Training & Equipment",
+   "Facility Management"
+  ],
+  "ctaHeading": "Need help in Hotels?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Hotels"
+ },
+ {
+  "slug": "logistics",
+  "title": "Logistics",
+  "subtitle": "HSE, pest control, warehouse cleaning, facility management and PPE services for logistics and supply chain operations.",
+  "aboutHeading": "How We Serve the Logistics Industry",
+  "about": [
+   "Logistics and supply chain operations depend on clean, safe, and pest-free warehouses and distribution centres. Worldison provides HSE consultancy and training, warehouse cleaning and maintenance, fumigation and pest control to protect stored goods, facility management, fire safety systems, security support, and PPE supply for warehouse workers.",
+   "We help logistics operators maintain compliance, protect inventory from pest damage, and keep facilities running efficiently across Edo State, Delta State and the wider South-South region."
+  ],
+  "servicesHeading": "Services for Logistics",
+  "services": [
+   "HSE Consultancy & Training",
+   "Warehouse Cleaning",
+   "Fumigation & Pest Control",
+   "Facility Management",
+   "Fire Safety",
+   "Security Services",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Logistics?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Logistics"
+ },
+ {
+  "slug": "manufacturing",
+  "title": "Manufacturing",
+  "subtitle": "HSE, pest control, industrial cleaning, facility management and PPE services for manufacturing plants and factories across Edo and Delta States.",
+  "aboutHeading": "How We Serve the Manufacturing Industry",
+  "about": [
+   "Manufacturing facilities require consistent safety compliance, cleanliness, and pest management to protect products, workers, and operations. Worldison provides HSE audits and training, industrial cleaning of production floors and equipment, fumigation and pest control to prevent contamination, facility management for ongoing maintenance, fire safety systems, and PPE supply for factory workers.",
+   "We help manufacturers maintain regulatory compliance, protect product quality, and create safe working environments across plants in Edo State, Delta State and the wider South-South region."
+  ],
+  "servicesHeading": "Services for Manufacturing",
+  "services": [
+   "HSE Audits & Training",
+   "Industrial Cleaning",
+   "Fumigation & Pest Control",
+   "Facility Management",
+   "Fire Safety",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Manufacturing?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Manufacturing"
+ },
+ {
+  "slug": "ngos",
+  "title": "NGOs",
+  "subtitle": "HSE, environmental, pest control, cleaning, facility management and training services for NGOs and development organisations.",
+  "aboutHeading": "How We Serve the NGOs Industry",
+  "about": [
+   "Non-governmental organisations and development agencies operating in Nigeria need reliable partners to maintain safe and compliant field offices, camps, and project sites. Worldison provides HSE consultancy and training, environmental services, fumigation and pest control, cleaning and janitorial services, facility management, fire safety, and PPE supply for NGO offices and project sites.",
+   "We help NGOs maintain safe, hygienic, and compliant operations across their project locations in Edo State, Delta State and the wider South-South region."
+  ],
+  "servicesHeading": "Services for NGOs",
+  "services": [
+   "HSE Consultancy & Training",
+   "Environmental Services",
+   "Fumigation & Pest Control",
+   "Cleaning & Janitorial Services",
+   "Facility Management",
+   "Fire Safety",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in NGOs?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=NGOs"
+ },
+ {
+  "slug": "oil-and-gas",
+  "title": "Oil & Gas",
+  "subtitle": "HSE, environmental, pest control, cleaning and fire safety services for upstream and downstream oil and gas operations across Edo and Delta States.",
+  "aboutHeading": "How We Serve the Oil & Gas Industry",
+  "about": [
+   "The oil and gas sector operates under stringent safety and environmental regulations. Worldison supports upstream and downstream operations with HSE consultancy, risk assessment, environmental impact assessment, waste management, fumigation and pest control at camps and facilities, industrial cleaning of rigs and facilities, fire safety training and equipment supply, and PPE provision.",
+   "We understand the compliance demands of the oil and gas industry and help operators maintain safe, compliant, and efficient facilities. Our teams are experienced in working within industrial and hazardous environments and can mobilise to sites across Edo State, Delta State and the wider South-South region."
+  ],
+  "servicesHeading": "Services for Oil & Gas",
+  "services": [
+   "HSE Consultancy & Training",
+   "Environmental Impact Assessment",
+   "Industrial Cleaning",
+   "Fumigation & Pest Control",
+   "Fire Safety Training & Equipment",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Oil & Gas?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Oil%20%26%20Gas"
+ },
+ {
+  "slug": "residential-and-estates",
+  "title": "Residential & Estates",
+  "subtitle": "Fumigation, pest control, cleaning, fire safety and security services for residential homes, estates and residential communities.",
+  "aboutHeading": "How We Serve the Residential & Estates Industry",
+  "about": [
+   "Residential properties and estates need effective pest control, cleaning, and safety services to maintain comfortable, healthy living environments. Worldison provides residential fumigation and pest control (including termite, rodent, cockroach, bedbug, and mosquito control), deep cleaning services, fire safety equipment and training for homes, security and gatekeeping support for estates, and PPE supply.",
+   "We serve individual homeowners, residential estates, gated communities, and property managers across Edo State, Delta State and the wider South-South region, with discreet, effective, and family-safe treatment methods."
+  ],
+  "servicesHeading": "Services for Residential & Estates",
+  "services": [
+   "Residential Fumigation & Pest Control",
+   "Deep Cleaning Services",
+   "Fire Safety Equipment & Training",
+   "Security & Gatekeeping Services",
+   "Termite Treatment"
+  ],
+  "ctaHeading": "Need help in Residential & Estates?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Residential%20%26%20Estates"
+ },
+ {
+  "slug": "retail",
+  "title": "Retail",
+  "subtitle": "HSE, pest control, cleaning, facility management and fire safety services for retail stores and shopping centres.",
+  "aboutHeading": "How We Serve the Retail Industry",
+  "about": [
+   "Retail environments require clean, safe, and pest-free spaces to protect products and provide a positive customer experience. Worldison provides HSE consultancy and training, commercial cleaning and janitorial services, fumigation and pest control for stores and warehouses, facility management, fire safety systems, and PPE supply for retail staff.",
+   "We help retail businesses and shopping centres maintain hygiene, safety compliance, and pest-free environments that protect both inventory and customer experience."
+  ],
+  "servicesHeading": "Services for Retail",
+  "services": [
+   "HSE Consultancy & Training",
+   "Commercial Cleaning & Janitorial Services",
+   "Fumigation & Pest Control",
+   "Facility Management",
+   "Fire Safety",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Retail?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Retail"
+ },
+ {
+  "slug": "warehousing",
+  "title": "Warehousing",
+  "subtitle": "HSE, pest control, warehouse cleaning, facility management and fire safety services for warehouses and distribution centres.",
+  "aboutHeading": "How We Serve the Warehousing Industry",
+  "about": [
+   "Warehouses and distribution centres are vulnerable to pest infestations that can damage stored goods and compromise inventory. Worldison provides HSE consultancy and training, warehouse cleaning and maintenance, fumigation and pest control (including rodent, insect, and termite management), facility management, fire safety systems, security support, and PPE supply for warehouse workers.",
+   "We help warehouse operators protect inventory from pest damage, maintain safety compliance, and keep facilities clean and operational."
+  ],
+  "servicesHeading": "Services for Warehousing",
+  "services": [
+   "HSE Consultancy & Training",
+   "Warehouse Cleaning",
+   "Fumigation & Pest Control",
+   "Facility Management",
+   "Fire Safety",
+   "Security Services",
+   "PPE Supply"
+  ],
+  "ctaHeading": "Need help in Warehousing?",
+  "ctaText": "Tell us about your operational requirements and we'll tailor a solution for your industry.",
+  "quoteHref": "/request-service?industry=Warehousing"
+ }
+]
