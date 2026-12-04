@@ -62,13 +62,13 @@ export function StudentLesson() {
   const flat = syllabus.flatMap((m, mi) => m.lessons.map((l, li) => ({ m: mi, l: li, title: l, done: li < m.done })));
   const [idx, setIdx] = useState(flat.findIndex((x) => !x.done));
   const [done, setDone] = useState<Set<number>>(new Set(flat.map((x, i) => (x.done ? i : -1)).filter((i) => i >= 0)));
-  const cur = flat[idx];
+  const cur = flat[idx]!;
   return (
     <div className="grid gap-6 xl:grid-cols-[1fr_340px]">
       <div className="space-y-6">
         <div className="flex aspect-video items-center justify-center rounded-xl bg-brand-dark text-brand-dark-foreground"><div className="text-center"><PlayCircle className="mx-auto size-16 text-accent" /><p className="mt-3 text-sm text-brand-dark-foreground/70">Video lesson</p></div></div>
         <Panel>
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">HSE Level 3 · {syllabus[cur.m].module}</p>
+          <p className="text-xs font-semibold uppercase tracking-wide text-accent">HSE Level 3 · {syllabus[cur.m]!.module}</p>
           <h2 className="mt-2 text-2xl font-bold text-foreground">{cur.title}</h2>
           <div className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
             <p>Lesson notes appear here. This area holds the written content for each lesson, including key points, diagrams and examples.</p>
@@ -111,11 +111,11 @@ export function StudentExam() {
         <p className="text-sm text-muted-foreground">{score} of {questions.length} correct · Pass mark 70%</p></div>
       <ul className="mt-6 space-y-2">{questions.map((q, i) => (
         <li key={i} className="flex items-start gap-3 rounded-lg border border-border p-3 text-sm">{ans[i] === correct[i] ? <CheckCircle2 className="size-5 shrink-0 text-accent" /> : <X className="size-5 shrink-0 text-red-600" />}
-          <div><p className="font-medium text-foreground">{q.q}</p><p className="text-xs text-muted-foreground">Correct answer: {q.options[correct[i]]}</p></div></li>))}</ul>
+          <div><p className="font-medium text-foreground">{q.q}</p><p className="text-xs text-muted-foreground">Correct answer: {q.options[correct[i]!]}</p></div></li>))}</ul>
       <button onClick={() => { setSubmitted(false); setAns({}); setCur(0); setSecs(1200); }} className={cn(btn.outline, "mt-6 w-full")}>Retake quiz</button>
     </Panel>
   );
-  const q = questions[cur];
+  const q = questions[cur]!;
   return (
     <div className="grid gap-6 xl:grid-cols-[1fr_300px]">
       <Panel>

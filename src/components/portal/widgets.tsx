@@ -37,7 +37,7 @@ const tones: Record<string, string> = {
   amber: "bg-amber-100 text-amber-800", red: "bg-red-100 text-red-700", blue: "bg-blue-100 text-blue-700",
 };
 export function Badge({ tone = "gray", children }: { tone?: keyof typeof tones | string; children: ReactNode }) {
-  return <span className={cn("inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold", tones[tone] ?? tones.gray)}>{children}</span>;
+  return <span className={cn("inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold", tones[tone] ?? tones["gray"])}>{children}</span>;
 }
 
 export function statusTone(s: string) {

@@ -17,10 +17,10 @@ const PORTALS = [
 
 /** Layout for every signed-in portal: preview switcher bar, sidebar, top bar. */
 export function PortalShell({ portal, user, tabs, tab, onTab, children }: {
-  portal: string; user: { name: string; role: string }; tabs: PortalTab[]; tab: string; onTab: (id: string) => void; children: ReactNode;
+  portal: string; user: { name: string; role: string }; tabs: PortalTab[]; tab?: string; onTab: (id: string) => void; children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
-  const current = tabs.find((t) => t.id === tab) ?? tabs[0];
+  const current = (tabs.find((t) => t.id === tab) ?? tabs[0])!;
   const nav = (
     <nav className="flex flex-col gap-1 p-3">
       {tabs.map((t) => (
@@ -74,6 +74,6 @@ export function PortalShell({ portal, user, tabs, tab, onTab, children }: {
   );
 }
 
-export function parseTab(search: Record<string, unknown>) {
-  return { tab: typeof search["tab"] === "string" ? (search["tab"] as string) : "overview" };
+export function parseTab(search: Record<string, unknown>): { tab?: string } {
+  return { tab: typeof search["tab"] === "string" ? (search["tab"] as string) : undefined };
 }
