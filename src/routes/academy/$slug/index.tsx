@@ -1,118 +1,138 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
-import { ArrowRight, Award, BookOpen, Calendar, CheckCircle2, ClipboardCheck, Clock, FileText, GraduationCap, Lock, RefreshCw, TrendingUp, Users } from "lucide-react";
-import { Container, Prose, btn } from "@/components/site/ui";
-import { courses } from "@/lib/content";
+import { createFileRoute, Link } from "@tanstack/react-router";
+import { useState } from "react";
+import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, Clock, GraduationCap, LockKeyhole, UserRound } from "lucide-react";
+import { Container, PageHero, Pill, btn } from "@/components/site/ui";
+import { useAcademyCourse } from "@/hooks/use-academy-courses";
+import { courseFee, courseSummary, enrollInFreeCourse, learningPath, type AcademyCourse } from "@/lib/academy-api";
 import { pageHead } from "@/lib/site";
 
 export const Route = createFileRoute("/academy/$slug/")({
-  loader: ({ params }) => {
-    const c = courses.find((s) => s.slug === params.slug);
-    if (!c) throw notFound();
-    return c;
-  },
-  head: ({ loaderData }) => loaderData
-    ? { meta: [...pageHead(`${loaderData.title} — Worldison Academy`, loaderData.subtitle).meta, { property: "og:image", content: loaderData.image }, { name: "twitter:image", content: loaderData.image }] }
-    : { meta: [{ title: "Course — Worldison Academy" }, { name: "robots", content: "noindex" }] },
+  head: ({ params }) => pageHead(params.slug.replaceAll("-", " "), "Course details, available lessons, and enrollment through Worldison Academy."),
   component: CourseDetail,
-  notFoundComponent: () => <Container className="py-24 text-center"><h1 className="text-2xl font-bold">Course not found</h1></Container>,
-  errorComponent: () => <Container className="py-24 text-center"><h1 className="text-2xl font-bold">This page didn't load</h1></Container>,
 });
 
-const assessIcons = [FileText, ClipboardCheck, Award, RefreshCw];
+function CourseDetail() {
+  const { slug } = Route.useParams();
+  const { course, error, loading, retry } = useAcademyCourse(slug);
+  const [enrolling, setEnrolling] = useState(false);
+  const [enrollmentError, setEnrollmentError] = useState("");
 
-function NumberedRow({ n, children, locked = false }: { n: number; children: string; locked?: boolean }) {
-  return (
-    <div className="flex items-center gap-4 rounded-lg border border-border bg-card px-4 py-3.5 text-sm font-medium shadow-xs">
-      <span className="flex size-7 shrink-0 items-center justify-center rounded-md bg-accent-soft text-xs font-bold text-accent">{n}</span>
-      <span className="flex-1">{children}</span>
-      {locked && <Lock className="size-4 text-muted-foreground" />}
-    </div>
-  );
+  if (loading) {
+    return <main className="py-24 text-center text-muted-foreground" aria-live="polite">Loading course details…</main>;
+  }
+  if (error || !course) {
+    return (
+      <main className="py-24">
+        <Container className="max-w-2xl text-center">
+          <h1 className="font-heading text-3xl font-bold">Course unavailable</h1>
+          <p className="mt-4 text-muted-foreground">{error || "This course could not be found."}</p>
+          <button type="button" onClick={retry} className={`${btn.outline} mt-6`}>Try again</button>
+          <Link to="/academy" className={`${btn.outline} mt-2`}>Back to Academy</Link>
+        </Container>
+      </main>
+    );
+  }
+
+  const enrolled = course.isEnrolled === true;
+  const lessons = course.lessons ?? [];
+  const firstLessonId = lessons[0]?.id;
+  const learningLink = firstLessonId ? learningPath(firstLessonId) : "/admin/dashboard.php";
+  const courseId = course.id;
+
+  async function enrollInCourse() {
+    setEnrolling(true);
+    setEnrollmentError("");
+    try {
+      await enrollInFreeCourse(courseId);
+      window.location.assign(learningLink);
+    } catch (cause) {
+      setEnrollmentError(cause instanceof Error ? cause.message : "Enrollment failed. Please try again.");
+    } finally {
+      setEnrolling(false);
+    }
+  }
+
+  return <CoursePage course={course} enrolled={enrolled} learningLink={learningLink} enrolling={enrolling}
+    enrollmentError={enrollmentError} onEnroll={enrollInCourse} />;
 }
 
-function CourseDetail() {
-  const c = Route.useLoaderData();
-  const sideRows = [
-    ...(c.starts ? [{ icon: Calendar, label: "Starts", value: c.starts }] : []),
-    { icon: Clock, label: "Duration", value: c.duration },
-    { icon: Users, label: "Availability", value: `${c.seats} seats left` },
-    { icon: TrendingUp, label: "Level", value: c.level },
-  ];
+function CoursePage({
+  course,
+  enrolled,
+  learningLink,
+  enrolling,
+  enrollmentError,
+  onEnroll,
+}: {
+  course: AcademyCourse;
+  enrolled: boolean;
+  learningLink: string;
+  enrolling: boolean;
+  enrollmentError: string;
+  onEnroll: () => void;
+}) {
+  const description = courseSummary(course.description);
+  const paid = course.type !== "free";
+  const lessons = course.lessons ?? [];
+
   return (
     <>
-      <section className="hero-grid text-brand-dark-foreground">
-        <Container className="grid items-center gap-10 py-16 lg:grid-cols-2">
+      <PageHero badge={<Pill icon={GraduationCap} dark>Worldison Academy</Pill>} title={course.title} subtitle={description}>
+        <Link to="/academy" className="mt-6 inline-flex items-center gap-2 text-sm text-brand-dark-foreground/80 hover:text-white">
+          <ArrowLeft className="size-4" /> All courses
+        </Link>
+      </PageHero>
+      <main className="py-16">
+        <Container className="grid gap-10 lg:grid-cols-[minmax(0,1fr)_340px]">
           <div>
-            <nav className="flex flex-wrap items-center gap-2 text-sm text-brand-dark-foreground/80">
-              <Link to="/">Home</Link><span>›</span><Link to="/academy">Academy</Link><span>›</span><span className="text-accent">{c.title}</span>
-            </nav>
-            <div className="mt-6 flex gap-2">
-              <span className="rounded-md bg-accent px-2 py-0.5 text-xs font-semibold text-accent-foreground">{c.category}</span>
-              <span className="rounded-md bg-brand-dark-foreground/10 px-2 py-0.5 text-xs font-semibold">{c.level}</span>
-            </div>
-            <h1 className="mt-4 text-4xl font-extrabold sm:text-5xl">{c.title}</h1>
-            <p className="mt-4 text-lg text-brand-dark-foreground/80">{c.subtitle}</p>
-            <div className="mt-6 flex flex-wrap gap-6 text-sm text-brand-dark-foreground/80">
-              <span className="flex items-center gap-2"><Clock className="size-4 text-accent" />{c.duration}</span>
-              {c.instructor && <span className="flex items-center gap-2"><GraduationCap className="size-4 text-accent" />{c.instructor}</span>}
-              <span className="flex items-center gap-2"><Users className="size-4 text-accent" />{c.seats} seats available</span>
-            </div>
+            <img src={course.thumbnail_url} alt={course.title} className="mb-8 aspect-video w-full rounded-2xl object-cover" />
+            <section aria-labelledby="course-description">
+              <h2 id="course-description" className="font-heading text-2xl font-bold">About this course</h2>
+              <p className="mt-4 whitespace-pre-line leading-7 text-muted-foreground">{description}</p>
+            </section>
+            <section className="mt-12" aria-labelledby="course-lessons">
+              <h2 id="course-lessons" className="font-heading text-2xl font-bold">Course lessons</h2>
+              {lessons.length ? (
+                <ol className="mt-5 divide-y divide-border rounded-xl border border-border">
+                  {lessons.map((lesson, index) => (
+                    <li key={lesson.id} className="flex items-center justify-between gap-4 p-4">
+                      <div className="flex min-w-0 items-center gap-3">
+                        {enrolled ? <BookOpen className="size-5 shrink-0 text-accent" /> : <LockKeyhole className="size-5 shrink-0 text-muted-foreground" />}
+                        <span className="min-w-0"><span className="block text-xs text-muted-foreground">Lesson {index + 1}</span><span className="font-medium">{lesson.title}</span></span>
+                      </div>
+                      {enrolled && <a className="shrink-0 text-sm font-semibold text-accent" href={learningPath(lesson.id)}>Open</a>}
+                    </li>
+                  ))}
+                </ol>
+              ) :               <p className="mt-4 text-muted-foreground">Lesson information will be available after enrollment.</p>}
+            </section>
           </div>
-          <img src={c.image} alt={c.title} className="aspect-[16/10] w-full rounded-2xl object-cover shadow-xl" />
-        </Container>
-      </section>
-      <section className="py-16">
-        <Container className="grid gap-10 lg:grid-cols-[1fr_380px]">
-          <div className="min-w-0">
-            <h2 className="text-2xl font-bold">Course Overview</h2>
-            <div className="mt-4 space-y-4 leading-relaxed text-muted-foreground">{c.overview.map((p, i) => <p key={i}>{p}</p>)}</div>
-            {c.outline.length > 0 && (
-              <>
-                <h2 className="mt-10 text-2xl font-bold">Course Outline</h2>
-                <div className="mt-5 space-y-3">{c.outline.map((o, i) => <NumberedRow key={i} n={i + 1}>{o}</NumberedRow>)}</div>
-              </>
-            )}
-            <h2 className="mt-10 text-2xl font-bold">Course Curriculum</h2>
-            <p className="mt-2 text-sm text-muted-foreground">{c.curriculumIntro}</p>
-            <div className="mt-5 space-y-3">{c.curriculum.map((o, i) => <NumberedRow key={i} n={i + 1} locked>{o}</NumberedRow>)}</div>
-            <div className="mt-5 flex flex-col gap-4 rounded-xl border border-border bg-card p-5 sm:flex-row sm:items-center">
-              <BookOpen className="size-5 shrink-0 text-accent" />
-              <p className="flex-1 text-sm text-muted-foreground">{c.unlockText}</p>
-              <Link to="/academy/$slug/register" params={{ slug: c.slug }} className={`${btn.green} shrink-0 px-4 py-2`}>Enrol to unlock</Link>
+          <aside className="h-fit rounded-2xl border border-border bg-card p-6 shadow-sm lg:sticky lg:top-24">
+            <h2 className="font-heading text-xl font-bold">Course information</h2>
+            <p className="mt-4 text-3xl font-bold">{courseFee(course)}</p>
+            {course.instructor_name && <p className="mt-5 flex items-center gap-2 text-sm text-muted-foreground"><UserRound className="size-4" />{course.instructor_name}</p>}
+            <p className="mt-3 flex items-center gap-2 text-sm text-muted-foreground"><Clock className="size-4" />{lessons.length} lessons</p>
+            <div className="mt-6">
+              {enrolled ? (
+                <a className={`${btn.green} w-full`} href={learningLink}>Start learning <ArrowRight className="size-4" /></a>
+              ) : paid ? (
+                <a className={`${btn.green} w-full`} href={`/payment/checkout.php?course_id=${encodeURIComponent(course.id)}`}>Enroll and pay <ArrowRight className="size-4" /></a>
+              ) : course.isAuthenticated ? (
+                <button type="button" className={`${btn.green} w-full`} disabled={enrolling} onClick={onEnroll}>
+                  {enrolling ? "Enrolling…" : "Enroll for free"} <ArrowRight className="size-4" />
+                </button>
+              ) : (
+                <a className={`${btn.green} w-full`} href="/login.php">Log in to enroll <ArrowRight className="size-4" /></a>
+              )}
             </div>
-            {c.requirements.length > 0 && (
-              <>
-                <h2 className="mt-10 text-2xl font-bold">Requirements</h2>
-                <ul className="mt-4 space-y-2.5">{c.requirements.map((r) => <li key={r} className="flex items-center gap-3 text-sm text-muted-foreground"><CheckCircle2 className="size-5 text-accent" />{r}</li>)}</ul>
-              </>
-            )}
-            <h2 className="mt-10 text-2xl font-bold">Assessment & Certification</h2>
-            <div className="mt-5 grid gap-4 sm:grid-cols-2">
-              {c.assessment.map((a, i) => {
-                const Icon = assessIcons[i] ?? FileText;
-                return (
-                  <div key={a.title} className="rounded-xl border border-border bg-muted/50 p-5">
-                    <Icon className="size-5 text-accent" />
-                    <h3 className="mt-3 text-sm font-bold">{a.title}</h3>
-                    <Prose className="mt-2 text-sm">{a.text}</Prose>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-          <aside className="h-fit rounded-xl border border-border bg-card p-6 shadow-xs lg:sticky lg:top-28">
-            <p className="text-sm text-muted-foreground">Course fee</p>
-            <p className="font-heading text-3xl font-bold">{c.fee}</p>
-            <div className="mt-5 space-y-4 border-y border-border py-5">
-              {sideRows.map((r) => (
-                <div key={r.label} className="flex items-start gap-3"><r.icon className="mt-0.5 size-4 text-accent" /><div><p className="text-xs text-muted-foreground">{r.label}</p><p className="text-sm font-semibold">{r.value}</p></div></div>
-              ))}
-            </div>
-            <Link to="/academy/$slug/register" params={{ slug: c.slug }} className={`${btn.green} mt-5 w-full`}>Register Now <ArrowRight className="size-4" /></Link>
-            <p className="mt-3 text-center text-xs text-muted-foreground">{c.payNote}</p>
+            {enrollmentError && <p className="mt-3 text-sm text-destructive" role="alert">{enrollmentError} <a className="underline" href="/login.php">Log in</a></p>}
+            <ul className="mt-6 space-y-3 border-t border-border pt-5 text-sm text-muted-foreground">
+              <li className="flex items-center gap-2"><CheckCircle2 className="size-4 text-accent" />Track progress in your LMS account</li>
+              <li className="flex items-center gap-2"><CheckCircle2 className="size-4 text-accent" />Certificates remain in your account</li>
+            </ul>
           </aside>
         </Container>
-      </section>
+      </main>
     </>
   );
 }

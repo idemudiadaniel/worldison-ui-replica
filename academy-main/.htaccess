@@ -1,0 +1,37 @@
+# Root entrypoint for shared hosting and Codespaces
+# Use index.php as the site front controller and prevent directory listing.
+
+DirectoryIndex index.php index.html
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # Route removed PHP public-page templates to their React routes.
+  RewriteRule ^public/?$ / [R=302,L]
+  RewriteRule ^public/index\.php$ / [R=302,L]
+  RewriteRule ^(?:public/)?about\.php$ /about [R=302,L]
+  RewriteRule ^(?:public/)?contact\.php$ /contact [R=302,L]
+  RewriteRule ^(?:public/)?(?:founders-message|our-history|our-values|who-we-are)\.php$ /about [R=302,L]
+  RewriteRule ^(?:public/)?(?:events|pricing|trainers)\.php$ /academy [R=302,L]
+  RewriteRule ^(?:public/)?starter-page\.php$ / [R=302,L]
+  RewriteRule ^(?:public/)?courses\.php$ /academy [R=302,L]
+
+  RewriteCond %{QUERY_STRING} (^|&)id=([0-9]+)(&|$)
+  RewriteRule ^course\.php$ /academy/id-%2? [R=302,L,NE]
+  RewriteRule ^course\.php$ /academy [R=302,L]
+  RewriteCond %{QUERY_STRING} (^|&)id=([0-9]+)(&|$)
+  RewriteRule ^public/course\.php$ /academy/id-%2? [R=302,L,NE]
+  RewriteRule ^public/course\.php$ /academy [R=302,L]
+
+  # Rewrite requests for non-existing files/directories to index.php
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+# Deny direct access to sensitive files
+<FilesMatch "\.(env|ini|phar|sh|bak|sql|log)$">
+  Require all denied
+</FilesMatch>

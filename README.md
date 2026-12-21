@@ -1,84 +1,48 @@
-# Worldison UI Replica
+# Worldison Ecosystem
 
-I want to recreate the COMPLETE FRONTEND UI of my existing Base44 application, Worldison Ecosystem https://worldison-nexus-pro.base44.app.
+The repository root is the application folder. It contains the React public
+website and the existing PHP LMS in `academy-main/`; React has not been
+converted to PHP, and the PHP application has not been replaced.
 
-IMPORTANT: This is a frontend extraction and visual replication project, NOT a backend migration or redesign.
+## Application responsibilities
 
-OBJECTIVE:
-Reproduce the entire existing Worldison website as faithfully as possible, preserving its original visual identity and written content.
+- **React (`src/`)** serves the public-facing website and course discovery pages.
+- **PHP (`academy-main/`)** remains authoritative for login, registration,
+  sessions, users, course records, enrollment, payments, learning progress,
+  certificates, and protected LMS pages.
+- **MySQL** remains the existing PHP application's database.
 
-STRICT REQUIREMENTS:
+The public pages are served from React. Existing PHP public-page URLs remain
+compatible through redirects to their corresponding React pages; legacy
+placeholder pages without a React equivalent redirect to the relevant About,
+Academy, or home page instead of presenting a second marketing site. No new
+marketing pages are introduced by this integration.
 
-1. CONTENT PRESERVATION
-- Reproduce all original headings, paragraphs, descriptions, labels, button text, navigation text and other written content exactly as displayed in the original application.
-- Do not rewrite, summarize, correct, paraphrase or improve any existing wording.
-- Do not invent replacement content.
-- Preserve the original page titles and section ordering.
-
-2. VISUAL FIDELITY
-- Match the original colors, typography, font sizes, spacing, margins, padding, borders, shadows, backgrounds, icons and component dimensions.
-- Reproduce the original navigation, header, footer, sidebars, cards, tables, forms, banners and dashboards.
-- Preserve the original desktop, tablet and mobile layouts.
-- Reproduce the visual identity consistently across every page.
-
-3. COMPLETE PAGE COVERAGE
-Inspect the entire original application, not just its homepage.
-
-Include every accessible page, including:
-- Public landing pages.
-- About and informational pages.
-- Course catalogue and course details.
-- Student dashboard.
-- Instructor dashboard.
-- Learning and lesson pages.
-- Assessments and examinations.
-- Certificates.
-- Articles and projects.
-- Services and service request pages.
-- Staff interfaces.
-- Administrative dashboards.
-- Every other accessible frontend page.
-
-4. FUNCTIONAL UI
-Reproduce visible interactions such as navigation, dropdowns, tabs, modals, accordions, buttons, search fields and forms wherever possible.
-
-Use realistic local placeholder data only where the original interface requires dynamic data that cannot be accessed. Do not pretend the original backend has been migrated.
-
-5. ARCHITECTURE
-Create a clean, reusable frontend project with reusable components and consistent styling.
-
-Keep frontend code separate from backend functionality.
-
-Do not migrate or recreate the Base44 database, authentication system, payment processing, or server functions. This project is only a visual and frontend reference for my existing PHP/Laravel application.
-
-6. QUALITY CONTROL
-Compare every recreated page with the original Base44 application.
-Identify pages that cannot be accessed or content that cannot be verified.
-Do not silently omit pages.
-Do not claim the frontend is complete until every accessible page has been reviewed.
-
-FINAL DELIVERABLE:
-A complete, editable frontend project that I can export to GitHub and use as the visual reference for converting my existing PHP/Laravel LMS interface to the same design.
-
-Do not redesign anything. Faithfully reproduce the original.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/5b33dedf-16cb-4b47-be3e-e8f6fbcd3519).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+## Local development
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
+
+Run the PHP application at `http://localhost:8000` and MySQL locally. Vite runs
+the React frontend at `http://localhost:8080` and proxies PHP routes, APIs,
+assets, authentication, and payment requests to port 8000. Use only a local
+database for development.
+
+## Apache/PHP deployment
+
+`npm run build:apache` creates a prerendered static React build in
+`dist/client/`. Copy its `index.html`, prerendered public route directories,
+`react-assets/`, and `worldison-academy-logo.png` into the PHP document root
+(`academy-main/` for the local layout). Keep the PHP application, `.htaccess`,
+`/assets/`, and `robots.txt` in place.
+
+Apache serves the React site at `/` and the public routes. PHP endpoints,
+authentication, payment callbacks, and protected LMS routes remain PHP-owned
+on the same origin. Redirect rules preserve legacy public URLs without
+redirecting API, session, payment, or LMS operations to React.
+
+Do not change production hosting or DNS until direct-route refreshes,
+authentication sessions, enrollment, payments, and callbacks have passed on
+staging.

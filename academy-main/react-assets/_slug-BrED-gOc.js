@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CXCudH8Z.js";import{n as t}from"./ui-Da0HIfhL.js";var n=e(),r=()=>(0,n.jsx)(t,{className:`py-24 text-center`,children:(0,n.jsx)(`h1`,{className:`text-2xl font-bold`,children:`Industry not found`})});export{r as notFoundComponent};

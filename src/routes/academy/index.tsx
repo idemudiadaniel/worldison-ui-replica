@@ -6,9 +6,9 @@ import {
 import { CourseCard } from "@/components/site/cards";
 import { FilterPills } from "@/components/site/FilterPills";
 import { Container, FeatureCard, IconTile, PageHero, Pill, SectionHeading } from "@/components/site/ui";
-import { courses, COURSE_ORDER, ordered } from "@/lib/content";
 import { pageHead } from "@/lib/site";
 import { cn } from "@/lib/utils";
+import { usePublishedCourses } from "@/hooks/use-academy-courses";
 
 export const Route = createFileRoute("/academy/")({
   head: () => pageHead("Worldison Academy", "Browse our catalogue of HSE, safety, and professional development courses. Register online, pay securely, and earn a verifiable digital certificate."),
@@ -52,8 +52,9 @@ const steps = [
 
 function Academy() {
   const [cat, setCat] = useState("All");
-  const [level, setLevel] = useState("All Levels");
-  const list = ordered(courses, COURSE_ORDER).filter((c) => (cat === "All" || c.category === cat) && (level === "All Levels" || c.level === level));
+  const { courses, error, loading, retry } = usePublishedCourses();
+  const categories = ["All", ...new Set(courses.map((course) => course.category_name).filter((value): value is string => Boolean(value)))];
+  const list = courses.filter((course) => cat === "All" || course.category_name === cat);
   return (
     <>
       <PageHero badge={<Pill icon={GraduationCap} dark>Worldison Academy</Pill>} title="Professional training that builds real careers"
@@ -68,12 +69,14 @@ function Academy() {
       <section className="py-16">
         <Container>
           <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
-            <FilterPills options={["All", "HSE", "Safety", "Environmental", "Professional Development", "Compliance"]} value={cat} onChange={setCat} />
-            <FilterPills options={["All Levels", "Foundation", "Intermediate", "Advanced", "Professional"]} value={level} onChange={setLevel} tone="green" size="sm" />
+            <FilterPills options={categories} value={cat} onChange={setCat} />
           </div>
-          {list.length === 0 ? <p className="mt-16 text-center text-muted-foreground">No courses match these filters.</p> : (
-            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{list.map((c) => <CourseCard key={c.slug} c={c} clamp />)}</div>
-          )}
+          {loading ? <p className="mt-16 text-center text-muted-foreground">Loading courses…</p> : null}
+          {error ? <div className="mt-12 text-center" role="alert"><p className="text-destructive">Unable to load courses: {error}</p><button type="button" onClick={retry} className="mt-4 rounded-md border border-border px-4 py-2 text-sm font-medium">Try again</button></div> : null}
+          {!loading && !error && list.length === 0 ? <p className="mt-16 text-center text-muted-foreground">{courses.length === 0 ? "No courses are available right now." : "No courses match this category."}</p> : null}
+          {!loading && !error && list.length > 0 ? (
+            <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{list.map((c) => <CourseCard key={c.id} c={c} clamp />)}</div>
+          ) : null}
         </Container>
       </section>
 

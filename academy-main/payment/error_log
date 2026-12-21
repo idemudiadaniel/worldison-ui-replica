@@ -1,0 +1,946 @@
+[18-Jul-2026 05:53:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 05:53:17 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[18-Jul-2026 05:53:17 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[18-Jul-2026 05:53:17 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[18-Jul-2026 05:53:17 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[18-Jul-2026 05:53:35 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 05:53:36 UTC] Paystack secret not configured
+[18-Jul-2026 05:53:42 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 05:53:42 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[18-Jul-2026 05:53:42 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[18-Jul-2026 05:53:42 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[18-Jul-2026 05:53:42 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 08:43:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:43:26 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 08:43:26 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 08:43:26 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 08:43:26 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 08:44:25 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:47:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:47:36 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 08:47:36 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 08:47:36 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 08:47:36 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 08:47:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:47:49 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 08:47:49 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 08:47:49 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 08:47:49 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 08:51:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:53:33 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '2-26' for key 'user_id' in /home/worldxaz/academy-main/payment/paystack_callback.php:36
+Stack trace:
+#0 /home/worldxaz/academy-main/payment/paystack_callback.php(36): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/payment/paystack_callback.php on line 36
+[20-Jul-2026 08:56:40 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '2-26' for key 'user_id' in /home/worldxaz/academy-main/payment/paystack_callback.php:39
+Stack trace:
+#0 /home/worldxaz/academy-main/payment/paystack_callback.php(39): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/payment/paystack_callback.php on line 39
+[20-Jul-2026 09:33:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:33:18 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 09:33:18 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 09:33:18 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 09:33:18 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 09:33:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:42:06 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:42:06 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 09:42:06 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 09:42:06 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 09:42:06 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 09:44:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:44:12 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 09:44:12 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 09:44:12 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 09:44:12 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 09:44:24 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 10:16:53 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 10:16:53 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 10:16:53 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 10:16:53 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 10:16:53 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 10:16:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 10:16:56 UTC] PHP Warning:  include(../inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 10:16:56 UTC] PHP Warning:  include(): Failed opening '../inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 42
+[20-Jul-2026 10:16:56 UTC] PHP Warning:  include(../inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 10:16:56 UTC] PHP Warning:  include(): Failed opening '../inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 43
+[20-Jul-2026 12:49:44 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 12:56:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 12:56:00 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'phone' in 'SELECT' in /home/worldxaz/academy-main/payment/checkout.php:83
+Stack trace:
+#0 /home/worldxaz/academy-main/payment/checkout.php(83): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/payment/checkout.php on line 83
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(/home/worldxaz/academy-main/payment/inc/header.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 89
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(): Failed opening '/home/worldxaz/academy-main/payment/inc/header.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 89
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(/home/worldxaz/academy-main/payment/inc/sidebar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 90
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(): Failed opening '/home/worldxaz/academy-main/payment/inc/sidebar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 90
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(/home/worldxaz/academy-main/payment/inc/navbar.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 91
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(): Failed opening '/home/worldxaz/academy-main/payment/inc/navbar.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 91
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(/home/worldxaz/academy-main/payment/inc/footer.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 326
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(): Failed opening '/home/worldxaz/academy-main/payment/inc/footer.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 326
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(/home/worldxaz/academy-main/payment/inc/script.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 327
+[20-Jul-2026 13:10:24 UTC] PHP Warning:  include(): Failed opening '/home/worldxaz/academy-main/payment/inc/script.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 327
+[20-Jul-2026 13:13:16 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:13:16 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:13:16 UTC] PHP Warning:  include(/home/worldxaz/academy-main/payment/../admin/inc/footer.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/payment/checkout.php on line 326
+[20-Jul-2026 13:13:16 UTC] PHP Warning:  include(): Failed opening '/home/worldxaz/academy-main/payment/../admin/inc/footer.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/payment/checkout.php on line 326
+[20-Jul-2026 13:14:44 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:14:44 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:17:22 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:17:22 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:24:42 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:24:42 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 158
+[20-Jul-2026 13:31:53 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 160
+[20-Jul-2026 13:31:53 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 160
+[21-Jul-2026 20:35:18 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 160
+[21-Jul-2026 20:35:18 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 160
+[22-Jul-2026 20:22:43 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 165
+[22-Jul-2026 20:22:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 165
+[22-Jul-2026 20:22:43 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 182
+[22-Jul-2026 20:22:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 182
+[22-Jul-2026 20:22:43 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 196
+[22-Jul-2026 20:22:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 196
+[22-Jul-2026 20:22:43 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 213
+[22-Jul-2026 20:22:43 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 213
+[22-Jul-2026 20:27:50 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 165
+[22-Jul-2026 20:27:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 165
+[22-Jul-2026 20:27:50 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 182
+[22-Jul-2026 20:27:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 182
+[22-Jul-2026 20:27:50 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 196
+[22-Jul-2026 20:27:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 196
+[22-Jul-2026 20:27:50 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 213
+[22-Jul-2026 20:27:50 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 213
+[22-Jul-2026 20:27:58 UTC] PHP Warning:  Undefined variable $user in /home/worldxaz/academy-main/payment/checkout.php on line 5
+[22-Jul-2026 20:32:49 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 170
+[22-Jul-2026 20:32:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 170
+[22-Jul-2026 20:32:49 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 187
+[22-Jul-2026 20:32:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 187
+[22-Jul-2026 20:32:49 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 201
+[22-Jul-2026 20:32:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 201
+[22-Jul-2026 20:32:49 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 218
+[22-Jul-2026 20:32:49 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 218
+[22-Jul-2026 20:34:17 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[22-Jul-2026 20:34:34 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 170
+[22-Jul-2026 20:34:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 170
+[22-Jul-2026 20:34:34 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 187
+[22-Jul-2026 20:34:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 187
+[22-Jul-2026 20:34:34 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 201
+[22-Jul-2026 20:34:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 201
+[22-Jul-2026 20:34:34 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 218
+[22-Jul-2026 20:34:34 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/payment/checkout.php on line 218
+[22-Jul-2026 20:34:50 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[22-Jul-2026 20:34:50 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[22-Jul-2026 20:34:50 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[22-Jul-2026 20:34:50 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[22-Jul-2026 20:34:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[28-Jul-2026 18:48:50 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 18:48:50 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 18:48:50 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 18:48:50 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[28-Jul-2026 18:49:17 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 18:49:17 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 18:49:17 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 18:49:17 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[28-Jul-2026 18:55:50 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 18:55:50 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 18:55:50 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 18:55:50 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[28-Jul-2026 18:56:18 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 18:56:18 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 18:56:18 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 18:56:18 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[28-Jul-2026 19:02:14 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 19:02:14 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 19:02:14 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 19:02:14 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[28-Jul-2026 19:04:29 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 19:04:29 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 19:04:29 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 19:04:29 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[28-Jul-2026 19:18:58 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 19:18:58 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 19:18:58 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 19:18:58 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[28-Jul-2026 19:19:22 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[28-Jul-2026 19:19:22 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[28-Jul-2026 19:19:22 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[28-Jul-2026 19:19:22 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:07:22 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:07:22 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:07:22 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:07:22 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:07:23 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:07:23 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:07:23 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:07:23 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:07:27 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:07:30 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:07:30 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:07:30 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:07:30 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:07:31 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:07:31 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:07:31 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:07:31 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:12:06 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:12:06 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:12:06 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:12:06 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:14:18 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:14:18 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:14:18 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:14:18 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[05-Aug-2026 13:23:48 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[05-Aug-2026 13:23:48 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[05-Aug-2026 13:23:48 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[05-Aug-2026 13:23:48 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[08-Aug-2026 19:01:08 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[08-Aug-2026 19:01:08 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[08-Aug-2026 19:01:08 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[08-Aug-2026 19:01:08 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[08-Aug-2026 19:01:36 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[08-Aug-2026 19:01:36 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[08-Aug-2026 19:01:36 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[08-Aug-2026 19:01:36 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 15:19:57 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 15:19:57 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 15:19:57 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 15:19:57 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 15:20:41 UTC] Paystack webhook received: charge.success
+[14-Aug-2026 20:16:24 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 20:16:24 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 20:16:24 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 20:16:24 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 20:19:25 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 20:19:25 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 20:19:25 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 20:19:25 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 20:19:48 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 20:19:48 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 20:19:48 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 20:19:48 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 20:30:16 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 20:30:16 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 20:30:16 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 20:30:16 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 21:20:42 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 21:20:42 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 21:20:42 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 21:20:42 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 21:21:08 UTC] Paystack webhook received: charge.success
+[14-Aug-2026 21:23:48 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 21:23:48 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 21:23:48 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 21:23:48 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 22:34:54 UTC] Paystack amount mismatch. Reference: cb879a6f0285dedcfd6a52d2f626d027 Expected: 10000 Received: 10153
+[14-Aug-2026 22:34:54 UTC] Paystack callback processing failed. Reference: cb879a6f0285dedcfd6a52d2f626d027 Error: Payment amount mismatch.
+[14-Aug-2026 22:50:57 UTC] Paystack webhook received an empty request.
+[14-Aug-2026 22:53:04 UTC] Paystack webhook received an empty request.
+[14-Aug-2026 22:55:58 UTC] Paystack amount mismatch. Reference: cb879a6f0285dedcfd6a52d2f626d027 Expected: 10000 Received: 10153
+[14-Aug-2026 22:55:58 UTC] Paystack callback processing failed. Reference: cb879a6f0285dedcfd6a52d2f626d027 Error: Payment amount mismatch.
+[14-Aug-2026 23:08:46 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 23:08:46 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 23:08:46 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 23:08:46 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 23:10:02 UTC] Paystack amount mismatch. Reference: 74419a231058de90a03bd1a3358a89eb Expected: 10000 Received: 10153
+[14-Aug-2026 23:10:02 UTC] Paystack callback processing failed. Reference: 74419a231058de90a03bd1a3358a89eb Error: Payment amount mismatch.
+[14-Aug-2026 23:13:20 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[14-Aug-2026 23:13:20 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[14-Aug-2026 23:13:20 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[14-Aug-2026 23:13:20 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[14-Aug-2026 23:13:43 UTC] Paystack webhook received: charge.success
+[17-Aug-2026 11:59:07 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[17-Aug-2026 11:59:07 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[17-Aug-2026 11:59:07 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[17-Aug-2026 11:59:07 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[17-Aug-2026 18:35:14 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[17-Aug-2026 18:35:14 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[17-Aug-2026 18:35:14 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[17-Aug-2026 18:35:14 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[17-Aug-2026 18:37:03 UTC] Paystack payment status | Reference=eb803e5d4c4bc5214809752ed2f02f3e | Status=success
+[17-Aug-2026 18:37:03 UTC] PAYSTACK AMOUNT MISMATCH | Reference=eb803e5d4c4bc5214809752ed2f02f3e | Expected=10000 | Received=10153
+[17-Aug-2026 18:37:03 UTC] Paystack callback processing failed. Reference: eb803e5d4c4bc5214809752ed2f02f3e Error: PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 05:12:43 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 05:12:43 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 05:12:43 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 05:12:43 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 05:16:16 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 05:16:16 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 05:16:16 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 05:16:16 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 05:30:24 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 05:30:24 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 05:30:24 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 05:30:24 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 05:33:00 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 05:33:00 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 05:33:00 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 05:33:00 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 05:33:02 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 05:33:02 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 05:33:02 UTC] Paystack callback processing failed. Reference: 7de183ea3c461e1dc58eaab2727cb27c Error: PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 05:36:28 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 05:36:28 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 05:36:28 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 05:36:28 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 05:39:33 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 05:39:33 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 05:39:33 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 05:39:33 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 05:42:38 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 05:42:38 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 05:42:38 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 05:42:38 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 05:45:43 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 05:45:43 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 05:45:43 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 05:45:43 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 05:48:47 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 05:48:47 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 05:48:47 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 05:48:47 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 06:17:53 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 06:17:53 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 06:17:53 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 06:17:53 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 06:49:35 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:49:35 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:49:35 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:49:35 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:49:48 UTC] PHP Warning:  Array to string conversion in /home/worldxaz/academy-main/payment/paystack_initialize.php on line 275
+[19-Aug-2026 06:51:43 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:51:43 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:51:43 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:51:43 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:52:22 UTC] PHP Warning:  Array to string conversion in /home/worldxaz/academy-main/payment/paystack_initialize.php on line 275
+[19-Aug-2026 06:53:33 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:53:33 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:53:33 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:53:33 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:56:22 UTC] PHP Warning:  Array to string conversion in /home/worldxaz/academy-main/payment/paystack_initialize.php on line 275
+[19-Aug-2026 06:56:37 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:56:37 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:56:37 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:56:37 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:57:39 UTC] PHP Warning:  Array to string conversion in /home/worldxaz/academy-main/payment/paystack_initialize.php on line 275
+[19-Aug-2026 06:57:45 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:57:45 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:57:45 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:57:45 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:57:51 UTC] PHP Warning:  Array to string conversion in /home/worldxaz/academy-main/payment/paystack_initialize.php on line 275
+[19-Aug-2026 06:58:29 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:58:29 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:58:29 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:58:29 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:58:53 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:58:53 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:58:53 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:58:53 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:58:57 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:58:57 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:58:57 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:58:57 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 06:59:25 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 06:59:25 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 06:59:25 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 06:59:25 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 07:00:39 UTC] PHP Warning:  Array to string conversion in /home/worldxaz/academy-main/payment/paystack_initialize.php on line 275
+[19-Aug-2026 07:04:19 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[19-Aug-2026 07:04:19 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[19-Aug-2026 07:04:19 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[19-Aug-2026 07:04:19 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[19-Aug-2026 07:05:33 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 07:05:33 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 07:05:33 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 07:05:33 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 07:05:36 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 07:05:36 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 07:05:36 UTC] Paystack callback processing failed. Reference: 755801ed770ccc881104da32badc644c Error: PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 07:09:13 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 07:09:13 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 07:09:13 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 07:09:13 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 07:12:24 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 07:12:24 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 07:12:24 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 07:12:24 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 07:14:24 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 07:14:24 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 07:14:24 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 07:14:24 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 07:15:40 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 07:15:40 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 07:15:40 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 07:15:40 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 07:18:53 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 07:18:53 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 07:18:53 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 07:18:53 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 07:22:28 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 07:22:28 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 07:22:28 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 07:22:28 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 08:11:29 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 08:11:29 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 08:11:29 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 08:11:29 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 08:19:56 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 08:19:56 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 08:19:56 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 08:19:56 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 09:08:26 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 09:08:26 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 09:08:26 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 09:08:26 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 09:16:54 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 09:16:54 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 09:16:54 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 09:16:54 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 10:05:53 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 10:05:53 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 10:05:53 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 10:05:53 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 10:13:46 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 10:13:46 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 10:13:46 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 10:13:46 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 11:03:56 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 11:03:56 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 11:03:56 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 11:03:56 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 11:10:07 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 11:10:07 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 11:10:07 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 11:10:07 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 12:07:16 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 12:07:16 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 12:07:16 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 12:07:16 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 12:11:14 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 12:11:14 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 12:11:14 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 12:11:14 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 13:03:10 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 13:03:10 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 13:03:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 13:03:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 13:09:25 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 13:09:25 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 13:09:25 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 13:09:25 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 14:08:09 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 14:08:09 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 14:08:09 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 14:08:09 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 14:13:56 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 14:13:56 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 14:13:56 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 14:13:56 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 15:06:55 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 15:06:55 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 15:06:55 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 15:06:55 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 15:12:42 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 15:12:42 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 15:12:42 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 15:12:42 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 16:05:38 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 16:05:38 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 16:05:38 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 16:05:38 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 16:11:25 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 16:11:25 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 16:11:25 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 16:11:25 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 17:03:41 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 17:03:41 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 17:03:41 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 17:03:41 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 17:09:28 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 17:09:28 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 17:09:28 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 17:09:28 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 18:07:01 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 18:07:01 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 18:07:01 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 18:07:01 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 18:10:59 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 18:10:59 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 18:10:59 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 18:10:59 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 19:02:55 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 19:02:55 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 19:02:55 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 19:02:55 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 19:09:10 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 19:09:10 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 19:09:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 19:09:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 20:07:54 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 20:07:54 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 20:07:54 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 20:07:54 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 20:13:42 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 20:13:42 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 20:13:42 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 20:13:42 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 21:06:41 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 21:06:41 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 21:06:41 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 21:06:41 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 21:12:28 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 21:12:28 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 21:12:28 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 21:12:28 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 22:05:23 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 22:05:23 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 22:05:23 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 22:05:23 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 22:11:10 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 22:11:10 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 22:11:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 22:11:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 23:03:25 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 23:03:25 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[19-Aug-2026 23:03:25 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[19-Aug-2026 23:03:25 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[19-Aug-2026 23:09:13 UTC] Paystack webhook received: charge.success
+[19-Aug-2026 23:09:13 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[19-Aug-2026 23:09:13 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[19-Aug-2026 23:09:13 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 00:06:48 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 00:06:48 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 00:06:48 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 00:06:48 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 00:10:45 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 00:10:45 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 00:10:45 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 00:10:45 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 01:02:41 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 01:02:41 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 01:02:41 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 01:02:41 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 01:08:56 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 01:08:56 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 01:08:56 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 01:08:56 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 02:07:39 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 02:07:39 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 02:07:39 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 02:07:39 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 02:13:26 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 02:13:26 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 02:13:26 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 02:13:26 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 03:06:26 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 03:06:26 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 03:06:26 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 03:06:26 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 03:12:13 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 03:12:13 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 03:12:13 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 03:12:13 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 04:05:09 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 04:05:09 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 04:05:09 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 04:05:09 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 04:10:56 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 04:10:56 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 04:10:56 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 04:10:56 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 05:03:10 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 05:03:10 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 05:03:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 05:03:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 05:08:57 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 05:08:57 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 05:08:57 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 05:08:57 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 06:06:30 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 06:06:30 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 06:06:30 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 06:06:30 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 06:10:29 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 06:10:29 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 06:10:29 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 06:10:29 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 07:02:26 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 07:02:26 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 07:02:26 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 07:02:26 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 07:08:42 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 07:08:42 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 07:08:42 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 07:08:42 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 08:07:24 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 08:07:24 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 08:07:24 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 08:07:24 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 08:13:11 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 08:13:11 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 08:13:11 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 08:13:11 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 09:06:10 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 09:06:10 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 09:06:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 09:06:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 09:11:57 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 09:11:57 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 09:11:57 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 09:11:57 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 10:04:55 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 10:04:55 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 10:04:55 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 10:04:55 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 10:10:41 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 10:10:41 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 10:10:41 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 10:10:41 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 11:02:56 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 11:02:56 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 11:02:56 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 11:02:56 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 11:08:42 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 11:08:42 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 11:08:42 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 11:08:42 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 12:06:16 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 12:06:16 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 12:06:16 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 12:06:16 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 12:10:13 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 12:10:13 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 12:10:13 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 12:10:13 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 13:02:10 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 13:02:10 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 13:02:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 13:02:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 13:08:24 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 13:08:24 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 13:08:24 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 13:08:24 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 14:07:08 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 14:07:08 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 14:07:08 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 14:07:08 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 14:12:54 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 14:12:54 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 14:12:54 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 14:12:54 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 15:05:55 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 15:05:55 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 15:05:55 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 15:05:55 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 15:11:41 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 15:11:41 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 15:11:41 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 15:11:41 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 16:04:37 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 16:04:37 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 16:04:37 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 16:04:37 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 16:10:23 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 16:10:23 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 16:10:23 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 16:10:23 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 17:02:40 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 17:02:40 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 17:02:40 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 17:02:40 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 17:08:26 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 17:08:26 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 17:08:26 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 17:08:26 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 18:06:01 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 18:06:01 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 18:06:01 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 18:06:01 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 18:09:58 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 18:09:58 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 18:09:58 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 18:09:58 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 19:01:55 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 19:01:55 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 19:01:55 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 19:01:55 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 19:08:08 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 19:08:08 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 19:08:08 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 19:08:08 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 20:06:52 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 20:06:52 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 20:06:52 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 20:06:52 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 20:12:38 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 20:12:38 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 20:12:38 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 20:12:38 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 21:05:38 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 21:05:38 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 21:05:38 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 21:05:38 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 21:11:24 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 21:11:24 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 21:11:24 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 21:11:24 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 22:04:20 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 22:04:20 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 22:04:20 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 22:04:20 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 22:10:06 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 22:10:06 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 22:10:06 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 22:10:06 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 23:02:25 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 23:02:25 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[20-Aug-2026 23:02:25 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[20-Aug-2026 23:02:25 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[20-Aug-2026 23:08:10 UTC] Paystack webhook received: charge.success
+[20-Aug-2026 23:08:10 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[20-Aug-2026 23:08:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[20-Aug-2026 23:08:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 00:05:45 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 00:05:45 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 00:05:45 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 00:05:45 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 00:09:41 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 00:09:41 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 00:09:41 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 00:09:41 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 01:01:40 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 01:01:40 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 01:01:40 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 01:01:40 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 01:07:53 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 01:07:53 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 01:07:53 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 01:07:53 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 02:06:37 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 02:06:37 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 02:06:37 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 02:06:37 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 02:12:22 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 02:12:22 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 02:12:22 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 02:12:22 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 03:05:25 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 03:05:25 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 03:05:25 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 03:05:25 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 03:11:11 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 03:11:11 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 03:11:11 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 03:11:11 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 04:04:06 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 04:04:06 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 04:04:06 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 04:04:06 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 04:09:51 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 04:09:51 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 04:09:51 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 04:09:51 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 05:02:09 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 05:02:09 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 05:02:09 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 05:02:09 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 05:07:54 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 05:07:54 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 05:07:54 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 05:07:54 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 06:05:31 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 06:05:31 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 06:05:31 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 06:05:31 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 06:09:27 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 06:09:27 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 06:09:27 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 06:09:27 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 07:01:26 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 07:01:26 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 07:01:26 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 07:01:26 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 07:07:38 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 07:07:38 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 07:07:38 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 07:07:38 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 08:06:23 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 08:06:23 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 08:06:23 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 08:06:23 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 08:12:08 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 08:12:08 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 08:12:08 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 08:12:08 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 09:05:08 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 09:05:08 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 09:05:08 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 09:05:08 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 09:10:53 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 09:10:53 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 09:10:53 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 09:10:53 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 10:03:51 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 10:03:51 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 10:03:51 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 10:03:51 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 10:09:37 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 10:09:37 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 10:09:37 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 10:09:37 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 11:01:54 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 11:01:54 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 11:01:54 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 11:01:54 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 11:07:40 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 11:07:40 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 11:07:40 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 11:07:40 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 12:05:15 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 12:05:15 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 12:05:15 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 12:05:15 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 12:09:11 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 12:09:11 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 12:09:11 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 12:09:11 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 13:01:10 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 13:01:10 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 13:01:10 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 13:01:10 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 13:07:22 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 13:07:22 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 13:07:22 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 13:07:22 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 14:06:07 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 14:06:07 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 14:06:07 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 14:06:07 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 14:11:52 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 14:11:52 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 14:11:52 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 14:11:52 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 15:04:53 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 15:04:53 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 15:04:53 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 15:04:53 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 15:10:39 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 15:10:39 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 15:10:39 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 15:10:39 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 16:03:36 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 16:03:36 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 16:03:36 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 16:03:36 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 16:09:21 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 16:09:21 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 16:09:21 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 16:09:21 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 17:01:39 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 17:01:39 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 17:01:39 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 17:01:39 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 17:07:24 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 17:07:24 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 17:07:24 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 17:07:24 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 18:05:01 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 18:05:01 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 18:05:01 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 18:05:01 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 18:08:55 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 18:08:55 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 18:08:55 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 18:08:55 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 19:00:55 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 19:00:55 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 19:00:55 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 19:00:55 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 19:07:06 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 19:07:06 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 19:07:06 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 19:07:06 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 20:05:52 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 20:05:52 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 20:05:52 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 20:05:52 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 20:11:37 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 20:11:37 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 20:11:37 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 20:11:37 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 21:04:38 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 21:04:38 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 21:04:38 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 21:04:38 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 21:10:23 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 21:10:23 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 21:10:23 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 21:10:23 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 22:03:20 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 22:03:20 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 22:03:20 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 22:03:20 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 22:09:03 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 22:09:03 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 22:09:03 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 22:09:03 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 23:01:23 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 23:01:23 UTC] Paystack payment status | Reference=7de183ea3c461e1dc58eaab2727cb27c | Status=success
+[21-Aug-2026 23:01:23 UTC] PAYSTACK AMOUNT MISMATCH | Reference=7de183ea3c461e1dc58eaab2727cb27c | Expected=10000 | Received=10153
+[21-Aug-2026 23:01:23 UTC] Paystack webhook processing failed. Event=charge.success Reference=7de183ea3c461e1dc58eaab2727cb27c Error=PAYSTACK_AMOUNT_MISMATCH
+[21-Aug-2026 23:07:07 UTC] Paystack webhook received: charge.success
+[21-Aug-2026 23:07:07 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[21-Aug-2026 23:07:07 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[21-Aug-2026 23:07:07 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[22-Aug-2026 00:04:43 UTC] Paystack webhook received: charge.success
+[22-Aug-2026 00:04:43 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[22-Aug-2026 00:04:43 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[22-Aug-2026 00:04:43 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[22-Aug-2026 01:00:38 UTC] Paystack webhook received: charge.success
+[22-Aug-2026 01:00:38 UTC] Paystack payment status | Reference=755801ed770ccc881104da32badc644c | Status=success
+[22-Aug-2026 01:00:38 UTC] PAYSTACK AMOUNT MISMATCH | Reference=755801ed770ccc881104da32badc644c | Expected=10000 | Received=10153
+[22-Aug-2026 01:00:38 UTC] Paystack webhook processing failed. Event=charge.success Reference=755801ed770ccc881104da32badc644c Error=PAYSTACK_AMOUNT_MISMATCH
+[23-Aug-2026 08:40:33 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[23-Aug-2026 08:40:33 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[23-Aug-2026 08:40:33 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[23-Aug-2026 08:40:33 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[23-Aug-2026 08:42:28 UTC] Paystack webhook received: charge.success
+[23-Aug-2026 08:42:28 UTC] Paystack payment status | Reference=865e3209158ecd9dcbec3fd7b127cb57 | Status=success
+[23-Aug-2026 08:42:28 UTC] PAYSTACK VALIDATION PASSED | Reference=865e3209158ecd9dcbec3fd7b127cb57 | LocalAmount=100 | RequestedAmount=10000 | ActualAmount=10153 | CustomerFee=153 | PaystackFees=153 | Currency=NGN | TransactionID=6484330439 | GatewayResponse=Approved
+[23-Aug-2026 08:42:29 UTC] Paystack payment successful. Reference=865e3209158ecd9dcbec3fd7b127cb57
+[23-Aug-2026 20:01:33 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[23-Aug-2026 20:01:33 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[23-Aug-2026 20:01:33 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[23-Aug-2026 20:01:33 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[23-Aug-2026 20:03:03 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[23-Aug-2026 20:03:03 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[23-Aug-2026 20:03:03 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[23-Aug-2026 20:03:03 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[23-Aug-2026 20:03:47 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[23-Aug-2026 20:03:47 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[23-Aug-2026 20:03:47 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[23-Aug-2026 20:03:47 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[25-Aug-2026 21:46:09 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[25-Aug-2026 21:46:09 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[25-Aug-2026 21:46:09 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[25-Aug-2026 21:46:09 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[25-Aug-2026 21:47:55 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[25-Aug-2026 21:47:55 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[25-Aug-2026 21:47:55 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[25-Aug-2026 21:47:55 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[25-Aug-2026 21:48:04 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[25-Aug-2026 21:48:04 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[25-Aug-2026 21:48:04 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[25-Aug-2026 21:48:04 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215
+[25-Aug-2026 21:48:11 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/payment/checkout.php on line 167
+[25-Aug-2026 21:48:11 UTC] PHP Warning:  Undefined array key "phone" in /home/worldxaz/academy-main/payment/checkout.php on line 184
+[25-Aug-2026 21:48:11 UTC] PHP Warning:  Undefined array key "address" in /home/worldxaz/academy-main/payment/checkout.php on line 198
+[25-Aug-2026 21:48:11 UTC] PHP Warning:  Undefined array key "country" in /home/worldxaz/academy-main/payment/checkout.php on line 215

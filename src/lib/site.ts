@@ -1,6 +1,6 @@
 // Shared constants copied verbatim from the original Worldison site.
 export const LOGO_URL =
-  "https://media.base44.com/images/public/6a90176403bc551cc777dc36/e7f560acb_logo.jpg/v1/fit/w_180,h_180/e7f560acb_logo.jpg";
+  "/worldison-academy-logo.png";
 export const PHONE = "+234 813 082 6625";
 export const PHONE_HREF = "tel:+2348130826625";
 export const EMAIL = "info@worldison.org";

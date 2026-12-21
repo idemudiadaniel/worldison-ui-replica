@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-CXCudH8Z.js";import{t}from"./PhpRedirect-CWgCd3iO.js";var n=e(),r=()=>(0,n.jsx)(t,{href:`/register.php`,label:`Worldison Academy registration`});export{r as component};

@@ -1,0 +1,1208 @@
+[09-Dec-2025 04:38:39 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/worldxaz/academy.worldison.org/admin/dashboard.php on line 57
+[09-Dec-2025 04:38:39 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/worldxaz/academy.worldison.org/admin/dashboard.php on line 68
+[09-Dec-2025 07:02:39 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/worldxaz/academy.worldison.org/admin/dashboard.php on line 57
+[09-Dec-2025 07:02:39 UTC] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in /home/worldxaz/academy.worldison.org/admin/dashboard.php on line 68
+[09-Dec-2025 08:49:20 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy.worldison.org/admin/profile.php on line 118
+[09-Dec-2025 08:49:20 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy.worldison.org/admin/profile.php on line 122
+[28-Apr-2026 16:17:14 Africa/Lagos] PHP Warning:  Undefined array key "email" in /home/worldxaz/public_html/academy/admin/profile.php on line 118
+[28-Apr-2026 16:17:14 Africa/Lagos] PHP Warning:  Undefined array key "bio" in /home/worldxaz/public_html/academy/admin/profile.php on line 122
+[26-May-2026 17:33:01 Africa/Lagos] PHP Warning:  Undefined array key "email" in /home/worldxaz/public_html/academy/admin/profile.php on line 118
+[26-May-2026 17:33:01 Africa/Lagos] PHP Warning:  Undefined array key "bio" in /home/worldxaz/public_html/academy/admin/profile.php on line 122
+[26-May-2026 17:33:20 Africa/Lagos] PHP Warning:  Undefined array key "email" in /home/worldxaz/public_html/academy/admin/profile.php on line 118
+[26-May-2026 17:33:20 Africa/Lagos] PHP Warning:  Undefined array key "bio" in /home/worldxaz/public_html/academy/admin/profile.php on line 122
+[26-May-2026 17:33:49 Africa/Lagos] PHP Warning:  Undefined array key "email" in /home/worldxaz/public_html/academy/admin/profile.php on line 118
+[26-May-2026 17:33:49 Africa/Lagos] PHP Warning:  Undefined array key "bio" in /home/worldxaz/public_html/academy/admin/profile.php on line 122
+[28-May-2026 12:39:29 Africa/Lagos] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/public_html/academy/admin/add_lesson.php on line 4
+[28-May-2026 12:39:29 Africa/Lagos] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/public_html/academy/admin/add_lesson.php on line 4
+[28-May-2026 12:40:30 Africa/Lagos] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/public_html/academy/admin/add_lesson.php on line 4
+[28-May-2026 12:40:30 Africa/Lagos] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/public_html/academy/admin/add_lesson.php on line 4
+[28-May-2026 12:40:57 Africa/Lagos] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/public_html/academy/inc/auth.php on line 2
+[28-May-2026 12:41:21 Africa/Lagos] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/public_html/academy/inc/auth.php on line 2
+[04-Jul-2026 11:58:33 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[04-Jul-2026 12:07:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[04-Jul-2026 12:07:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[04-Jul-2026 14:14:50 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[04-Jul-2026 14:14:50 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[04-Jul-2026 14:26:21 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[04-Jul-2026 14:26:21 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[04-Jul-2026 14:46:19 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[04-Jul-2026 14:46:19 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[05-Jul-2026 12:09:01 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/settings.php on line 107
+[05-Jul-2026 12:09:01 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/settings.php on line 117
+[05-Jul-2026 12:09:22 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[05-Jul-2026 12:09:22 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[07-Jul-2026 12:52:44 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/settings.php on line 107
+[07-Jul-2026 12:52:44 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/settings.php on line 117
+[07-Jul-2026 12:52:48 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/settings.php on line 107
+[07-Jul-2026 12:52:48 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/settings.php on line 117
+[07-Jul-2026 12:58:33 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[07-Jul-2026 12:58:33 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[07-Jul-2026 12:58:41 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[07-Jul-2026 12:58:41 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[07-Jul-2026 12:59:47 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[07-Jul-2026 12:59:47 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[07-Jul-2026 12:59:47 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[07-Jul-2026 12:59:47 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[07-Jul-2026 12:59:47 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/settings.php on line 107
+[07-Jul-2026 12:59:47 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/settings.php on line 117
+[07-Jul-2026 13:03:00 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[07-Jul-2026 13:03:00 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[07-Jul-2026 13:03:31 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[07-Jul-2026 13:03:31 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[10-Jul-2026 21:09:27 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:120
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(120): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 120
+[10-Jul-2026 21:10:10 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:120
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(120): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 120
+[10-Jul-2026 21:10:47 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[10-Jul-2026 21:11:22 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[11-Jul-2026 10:39:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[13-Jul-2026 06:26:21 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 06:26:51 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 06:27:27 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 14:24:40 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 14:25:44 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 14:29:08 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 14:34:54 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 14:35:37 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[13-Jul-2026 14:37:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:120
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(120): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 120
+[13-Jul-2026 14:39:51 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 14:40:33 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:120
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(120): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 120
+[13-Jul-2026 15:12:07 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:122
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(122): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 122
+[13-Jul-2026 15:12:15 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:122
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(122): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 122
+[13-Jul-2026 15:12:52 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:122
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(122): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 122
+[13-Jul-2026 15:21:30 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 15:39:44 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 15:39:56 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:122
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(122): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 122
+[13-Jul-2026 15:40:05 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:122
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(122): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 122
+[13-Jul-2026 15:40:46 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:122
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(122): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 122
+[13-Jul-2026 15:42:16 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'INSERT INTO' in /home/worldxaz/academy-main/admin/add_lesson.php:122
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/add_lesson.php(122): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/add_lesson.php on line 122
+[13-Jul-2026 15:42:32 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[13-Jul-2026 15:53:33 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[13-Jul-2026 15:53:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[13-Jul-2026 15:53:52 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[13-Jul-2026 15:53:52 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[13-Jul-2026 19:26:36 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/certificates.php on line 9
+[15-Jul-2026 16:58:03 UTC] Course upload failed: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'reading_time' in 'INSERT INTO'
+[15-Jul-2026 17:55:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[15-Jul-2026 17:55:04 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[15-Jul-2026 17:55:12 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/watch_lesson.php on line 165
+[15-Jul-2026 17:55:26 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/watch_lesson.php on line 165
+[18-Jul-2026 05:23:02 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 05:23:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 05:23:17 UTC] PHP Deprecated:  trim(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/watch_lesson.php on line 165
+[18-Jul-2026 05:53:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 05:53:11 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 05:53:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 05:53:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:23:54 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 06:23:54 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[18-Jul-2026 06:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 20:31:07 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/certificates.php on line 9
+[19-Jul-2026 20:31:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[19-Jul-2026 20:31:57 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:00 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[19-Jul-2026 21:28:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:28:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[19-Jul-2026 21:30:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[19-Jul-2026 21:30:11 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 05:39:17 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/certificates.php on line 9
+[20-Jul-2026 05:39:27 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/certificates.php on line 9
+[20-Jul-2026 06:03:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 06:03:57 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 06:08:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 06:08:50 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 06:13:36 UTC] Course upload failed: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '-' for key 'slug'
+[20-Jul-2026 06:14:02 UTC] Course upload failed: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '-' for key 'slug'
+[20-Jul-2026 06:14:32 UTC] Course upload failed: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '-' for key 'slug'
+[20-Jul-2026 06:14:40 UTC] Course upload failed: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '-' for key 'slug'
+[20-Jul-2026 06:15:52 UTC] Course upload failed: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '-' for key 'slug'
+[20-Jul-2026 06:17:07 UTC] Course upload failed: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry '-' for key 'slug'
+[20-Jul-2026 06:37:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 06:37:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 06:38:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 06:38:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 06:41:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 06:41:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 07:16:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 07:16:39 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 07:17:22 UTC] PHP Warning:  Undefined variable $instructor in /home/worldxaz/academy-main/admin/certificate_action.php on line 162
+[20-Jul-2026 07:17:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/certificate_action.php on line 162
+[20-Jul-2026 07:17:22 UTC] PHP Warning:  Undefined variable $ceo in /home/worldxaz/academy-main/admin/certificate_action.php on line 167
+[20-Jul-2026 07:17:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/certificate_action.php on line 167
+[20-Jul-2026 07:37:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 07:37:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 07:53:21 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 07:53:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:06:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:06:32 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:10:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:10:39 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:10:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:10:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:11:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:11:01 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:11:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:11:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:11:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:11:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:11:29 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:11:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:17:11 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[20-Jul-2026 08:17:11 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[20-Jul-2026 08:17:43 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[20-Jul-2026 08:17:43 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[20-Jul-2026 08:18:22 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/settings.php on line 107
+[20-Jul-2026 08:18:22 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/settings.php on line 117
+[20-Jul-2026 08:18:42 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[20-Jul-2026 08:18:42 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[20-Jul-2026 08:18:50 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:18:50 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:21:20 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:21:20 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 08:47:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 08:47:43 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:00:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:00:39 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:00:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'payment_status' in 'SELECT' in /home/worldxaz/academy-main/admin/view_courses.php:52
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/view_courses.php(52): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/view_courses.php on line 52
+[20-Jul-2026 09:30:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:31:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:31:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:33:11 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:33:11 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:34:04 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:34:04 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:41:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:41:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:44:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:44:07 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:44:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:44:40 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 09:47:15 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 09:47:15 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 10:12:51 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 10:12:51 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 10:16:40 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 10:16:40 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 12:55:56 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 12:55:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 13:17:18 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 13:17:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[20-Jul-2026 13:24:43 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[20-Jul-2026 13:24:43 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[21-Jul-2026 20:33:57 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[21-Jul-2026 20:33:57 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[21-Jul-2026 20:34:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[21-Jul-2026 20:34:36 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[21-Jul-2026 20:35:07 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[21-Jul-2026 20:35:07 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[21-Jul-2026 21:34:39 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[21-Jul-2026 21:34:39 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[22-Jul-2026 19:35:12 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[22-Jul-2026 19:35:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[22-Jul-2026 20:22:36 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[22-Jul-2026 20:22:36 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[22-Jul-2026 20:35:14 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[22-Jul-2026 20:35:14 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[22-Jul-2026 20:43:18 UTC] PHP Warning:  require_once(/home/worldxaz/academy-main/admin/inc/auth.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/admin/draft_courses.php on line 8
+[22-Jul-2026 20:43:18 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/worldxaz/academy-main/admin/inc/auth.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/admin/draft_courses.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/draft_courses.php on line 8
+[22-Jul-2026 20:48:32 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[22-Jul-2026 20:59:21 UTC] PHP Warning:  require_once(/home/worldxaz/academy-main/admin../inc/csrf.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/admin/draft_courses.php on line 8
+[22-Jul-2026 20:59:21 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/worldxaz/academy-main/admin../inc/csrf.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/admin/draft_courses.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/draft_courses.php on line 8
+[22-Jul-2026 21:56:35 UTC] PHP Warning:  include(/home/worldxaz/academy-main/admin/edit_course_view.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/admin/edit_course.php on line 79
+[22-Jul-2026 21:56:35 UTC] PHP Warning:  include(): Failed opening '/home/worldxaz/academy-main/admin/edit_course_view.php' for inclusion (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/admin/edit_course.php on line 79
+[22-Jul-2026 22:15:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[22-Jul-2026 22:15:01 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/inc/edit_course_view.php on line 329
+[22-Jul-2026 22:16:00 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/inc/edit_course_view.php on line 329
+[22-Jul-2026 22:17:44 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[22-Jul-2026 22:17:53 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[22-Jul-2026 22:20:58 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/inc/edit_course_view.php on line 329
+[22-Jul-2026 22:21:29 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[22-Jul-2026 22:21:55 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[22-Jul-2026 22:22:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[22-Jul-2026 22:22:29 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/inc/edit_course_view.php on line 329
+[22-Jul-2026 22:25:29 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:25:29 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:27:21 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:27:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:27:59 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:27:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:28:56 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:28:56 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:30:01 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:30:01 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:30:49 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:30:49 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:31:26 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'SET' in /home/worldxaz/academy-main/admin/edit_lesson.php:74
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/edit_lesson.php(74): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/edit_lesson.php on line 74
+[22-Jul-2026 22:33:57 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:33:57 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:34:37 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:34:37 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:34:48 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:34:48 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:35:27 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:35:27 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:35:33 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:35:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:36:13 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:36:13 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:37:04 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:37:04 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:37:24 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:37:24 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:37:38 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:37:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:38:20 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:38:20 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:38:38 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:38:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:39:45 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:39:45 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:39:59 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:39:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:40:42 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:40:42 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:40:51 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:40:51 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:41:38 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:41:38 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:41:50 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:41:50 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:18 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:22 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:23 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:59 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:42:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:43:21 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:43:21 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:43:57 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:43:57 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:44:45 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:44:45 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:45:37 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:45:37 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:45:54 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:45:54 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:46:30 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:46:30 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:46:45 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:46:45 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:47:12 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:47:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:47:18 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:47:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:48:22 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:48:22 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:48:29 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:48:29 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:49:26 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:49:26 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:49:34 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:49:34 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:50:12 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:50:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:50:23 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:50:23 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:51:10 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:51:10 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[22-Jul-2026 22:51:38 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[22-Jul-2026 23:57:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[23-Jul-2026 21:18:49 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:18:49 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:19:48 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[23-Jul-2026 21:22:54 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[23-Jul-2026 21:30:10 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[23-Jul-2026 21:30:10 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[24-Jul-2026 08:50:13 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/certificates.php on line 9
+[24-Jul-2026 08:50:35 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/my_courses.php on line 9
+[24-Jul-2026 08:51:34 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 08:51:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[24-Jul-2026 20:33:01 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[25-Jul-2026 00:30:26 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[25-Jul-2026 22:26:09 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[26-Jul-2026 20:18:58 UTC] PHP Notice:  session_start(): Ignoring session_start() because a session is already active in /home/worldxaz/academy-main/inc/auth.php on line 2
+[26-Jul-2026 20:57:45 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:28
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(28): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 28
+[26-Jul-2026 21:11:26 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/worldxaz/academy-main/admin/delete_course.php on line 3
+[26-Jul-2026 21:11:50 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[23000]: Integrity constraint violation: 1451 Cannot delete or update a parent row: a foreign key constraint fails (`worldxaz_lms`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`course_id`) REFERENCES `courses` (`id`)) in /home/worldxaz/academy-main/admin/delete_course.php:31
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/delete_course.php(31): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/delete_course.php on line 31
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[26-Jul-2026 21:53:29 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:10:57 UTC] PHP Parse error:  syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" in /home/worldxaz/academy-main/admin/inc/edit_course_view.php on line 322
+[27-Jul-2026 06:11:21 UTC] PHP Parse error:  syntax error, unexpected token "endforeach", expecting "elseif" or "else" or "endif" in /home/worldxaz/academy-main/admin/inc/edit_course_view.php on line 322
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:34:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:35:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[27-Jul-2026 06:37:02 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'SET' in /home/worldxaz/academy-main/admin/edit_lesson.php:74
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/edit_lesson.php(74): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/edit_lesson.php on line 74
+[28-Jul-2026 14:23:08 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'seo_title' in 'SET' in /home/worldxaz/academy-main/admin/edit_lesson.php:74
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/edit_lesson.php(74): PDOStatement->execute()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/admin/edit_lesson.php on line 74
+[28-Jul-2026 14:42:44 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/worldxaz/academy-main/admin/edit_lesson.php on line 337
+[28-Jul-2026 14:42:48 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/worldxaz/academy-main/admin/edit_lesson.php on line 337
+[28-Jul-2026 14:43:20 UTC] PHP Parse error:  syntax error, unexpected token "<", expecting end of file in /home/worldxaz/academy-main/admin/edit_lesson.php on line 336
+[28-Jul-2026 15:36:23 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/edit_lesson.php on line 468
+[28-Jul-2026 15:59:52 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/edit_lesson.php on line 514
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 15:59:59 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:05:59 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 17:05:59 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 17:06:33 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 17:06:33 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 17:11:05 UTC] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in /home/worldxaz/academy-main/admin/edit_lesson.php on line 514
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 17:42:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 18:48:43 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 18:56:10 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 19:02:07 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[28-Jul-2026 19:03:12 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 19:03:12 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 19:03:30 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 19:03:30 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[28-Jul-2026 19:18:52 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[29-Jul-2026 07:29:54 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[29-Jul-2026 12:58:50 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/payments.php on line 5
+[31-Jul-2026 20:27:17 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/payments.php on line 5
+[31-Jul-2026 20:28:13 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/payments.php on line 5
+[31-Jul-2026 20:28:42 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/payments.php on line 5
+[31-Jul-2026 20:29:59 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/payments.php on line 5
+[31-Jul-2026 20:55:24 UTC] PHP Warning:  Undefined array key "role" in /home/worldxaz/academy-main/admin/payments.php on line 5
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:21 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:22 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:24 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:25 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:57:25 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 12:58:09 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:05:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:06:37 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:14:08 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:22:35 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:23:03 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:23:03 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[05-Aug-2026 13:23:27 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[07-Aug-2026 19:20:30 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[07-Aug-2026 19:20:30 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[08-Aug-2026 18:21:18 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:21:30 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:29:24 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:31:13 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 209
+[08-Aug-2026 18:35:15 UTC] PHP Fatal error:  Uncaught Error: Class "ImageService" not found in /home/worldxaz/academy-main/admin/course-details.php:372
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/course-details.php on line 372
+[08-Aug-2026 18:35:22 UTC] PHP Fatal error:  Uncaught Error: Class "ImageService" not found in /home/worldxaz/academy-main/admin/course-details.php:372
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/course-details.php on line 372
+[08-Aug-2026 18:37:24 UTC] PHP Fatal error:  Uncaught Error: Class "ImageService" not found in /home/worldxaz/academy-main/admin/course-details.php:126
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/course-details.php on line 126
+[08-Aug-2026 18:37:34 UTC] PHP Fatal error:  Uncaught Error: Class "ImageService" not found in /home/worldxaz/academy-main/admin/course-details.php:126
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/course-details.php on line 126
+[08-Aug-2026 18:38:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:43:31 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:43:41 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_PATH" in /home/worldxaz/academy-main/app/Services/ImageService.php:37
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/course-details.php(127): ImageService::thumbnail()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/app/Services/ImageService.php on line 37
+[08-Aug-2026 18:44:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:44:11 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_PATH" in /home/worldxaz/academy-main/app/Services/ImageService.php:37
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/course-details.php(127): ImageService::thumbnail()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/app/Services/ImageService.php on line 37
+[08-Aug-2026 18:44:26 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 203
+[08-Aug-2026 18:45:51 UTC] PHP Fatal error:  Uncaught Error: Undefined constant "BASE_PATH" in /home/worldxaz/academy-main/app/Services/ImageService.php:37
+Stack trace:
+#0 /home/worldxaz/academy-main/admin/course-details.php(127): ImageService::thumbnail()
+#1 {main}
+  thrown in /home/worldxaz/academy-main/app/Services/ImageService.php on line 37
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:49:12 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 213
+[08-Aug-2026 18:53:31 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 210
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:00:56 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:23 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[08-Aug-2026 19:01:31 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[14-Aug-2026 21:23:09 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[14-Aug-2026 21:23:09 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[17-Aug-2026 11:48:59 UTC] PHP Warning:  require_once(/home/worldxaz/academy-main/admin/inc/payment/PaymentRepository.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/admin/payments.php on line 12
+[17-Aug-2026 11:48:59 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/worldxaz/academy-main/admin/inc/payment/PaymentRepository.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/admin/payments.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/payments.php on line 12
+[17-Aug-2026 11:50:34 UTC] PHP Warning:  require_once(/home/worldxaz/academy-main/admin../inc/payment/PaymentRepository.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/admin/payments.php on line 12
+[17-Aug-2026 11:50:34 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/worldxaz/academy-main/admin../inc/payment/PaymentRepository.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/admin/payments.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/payments.php on line 12
+[17-Aug-2026 11:50:37 UTC] PHP Warning:  require_once(/home/worldxaz/academy-main/admin../inc/payment/PaymentRepository.php): Failed to open stream: No such file or directory in /home/worldxaz/academy-main/admin/payments.php on line 12
+[17-Aug-2026 11:50:37 UTC] PHP Fatal error:  Uncaught Error: Failed opening required '/home/worldxaz/academy-main/admin../inc/payment/PaymentRepository.php' (include_path='.:/opt/alt/php81/usr/share/pear:/opt/alt/php81/usr/share/php:/usr/share/pear:/usr/share/php') in /home/worldxaz/academy-main/admin/payments.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/worldxaz/academy-main/admin/payments.php on line 12
+[23-Aug-2026 09:31:00 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[23-Aug-2026 09:31:09 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[23-Aug-2026 09:54:29 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[23-Aug-2026 09:54:29 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[23-Aug-2026 19:52:45 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[23-Aug-2026 19:52:45 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[23-Aug-2026 19:53:04 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[23-Aug-2026 19:53:04 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[23-Aug-2026 19:53:30 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[23-Aug-2026 19:53:30 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[23-Aug-2026 19:57:01 UTC] PHP Warning:  Undefined array key "email" in /home/worldxaz/academy-main/admin/profile.php on line 136
+[23-Aug-2026 19:57:01 UTC] PHP Warning:  Undefined array key "bio" in /home/worldxaz/academy-main/admin/profile.php on line 140
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[23-Aug-2026 19:58:06 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[25-Aug-2026 21:46:02 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[26-Aug-2026 23:19:17 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:10:07 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[29-Aug-2026 19:10:07 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[29-Aug-2026 19:17:06 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[29-Aug-2026 19:17:06 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:18:00 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:19:33 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[29-Aug-2026 19:19:33 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:21:34 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[29-Aug-2026 19:33:28 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[29-Aug-2026 19:33:28 UTC] PHP Warning:  Undefined variable $courseTitle in /home/worldxaz/academy-main/admin/manage_courses.php on line 98
+[31-Aug-2026 06:56:45 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[31-Aug-2026 07:13:02 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[31-Aug-2026 07:13:02 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[31-Aug-2026 07:13:18 UTC] PHP Warning:  Undefined global variable $_SESSION in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[31-Aug-2026 07:13:18 UTC] PHP Warning:  Trying to access array offset on value of type null in /home/worldxaz/academy-main/admin/add_lesson.php on line 4
+[31-Aug-2026 07:13:47 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[31-Aug-2026 07:14:15 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[31-Aug-2026 07:14:38 UTC] PHP Warning:  Undefined array key "student_id" in /home/worldxaz/academy-main/admin/certificate_action.php on line 153
+[31-Aug-2026 07:44:54 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[01-Sep-2026 08:43:36 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220
+[01-Sep-2026 22:15:37 UTC] PHP Warning:  Undefined array key "description" in /home/worldxaz/academy-main/admin/course-details.php on line 220

@@ -1,0 +1,55 @@
+/* =========================================================
+   SIDEBAR LAYOUT
+========================================================= */
+
+.sidebar {
+    overflow-y: auto;
+}
+
+.sidebar > .navbar {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    justify-content: flex-start !important;
+}
+
+
+/* BRAND */
+
+.sidebar-brand {
+    flex-shrink: 0;
+}
+
+.sidebar-brand a {
+    gap: 10px;
+}
+
+
+/* PROFILE */
+
+.sidebar .dropdown {
+    flex-shrink: 0;
+}
+
+
+/* NAVIGATION */
+
+.sidebar .navbar-nav {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+}
+
+.sidebar .navbar-nav .nav-link {
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+/* REMOVE UNNECESSARY SPACING */
+
+.sidebar .navbar-nav > .nav-link:first-child {
+    margin-top: 0;
+}
+
+.sidebar .navbar-nav > .nav-link:last-child {
+    margin-bottom: 0;
+}

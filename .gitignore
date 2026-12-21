@@ -15,6 +15,7 @@ dist-ssr
 .tanstack/**
 .nitro
 *.local
+.worldison-backups/
 
 # Wrangler / Cloudflare
 .wrangler/
@@ -30,3 +31,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Academy deployment secrets and vendored dependencies
+/academy-main/.env
+/academy-main/vendor/

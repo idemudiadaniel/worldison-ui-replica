@@ -10,6 +10,23 @@
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
 export default defineConfig({
+  vite: {
+    server: {
+      proxy: {
+        "/admin": "http://localhost:8000",
+        "/api": "http://localhost:8000",
+        "/assets": "http://localhost:8000",
+        "/contact.php": "http://localhost:8000",
+        "/course.php": "http://localhost:8000",
+        "/courses.php": "http://localhost:8000",
+        "/inc": "http://localhost:8000",
+        "/login.php": "http://localhost:8000",
+        "/logout.php": "http://localhost:8000",
+        "/payment": "http://localhost:8000",
+        "/register.php": "http://localhost:8000",
+      },
+    },
+  },
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this

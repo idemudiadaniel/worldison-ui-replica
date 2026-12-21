@@ -1,11 +1,12 @@
 {
-  "name": "tanstack_start_ts",
+  "name": "worldison-ecosystem",
   "private": true,
   "sideEffects": false,
   "type": "module",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
+    "build:apache": "vite build --config vite.apache.config.ts",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",

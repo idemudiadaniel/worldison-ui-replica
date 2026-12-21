@@ -5,8 +5,9 @@ import {
 import { ServiceCard, CourseCard } from "@/components/site/cards";
 import { industryIcons } from "@/components/site/icons";
 import { Container, Eyebrow, FeatureCard, Pill, SectionHeading, btn } from "@/components/site/ui";
-import { courses, ordered, services, SERVICE_ORDER } from "@/lib/content";
+import { ordered, services, SERVICE_ORDER } from "@/lib/content";
 import { pageHead } from "@/lib/site";
+import { usePublishedCourses } from "@/hooks/use-academy-courses";
 
 export const Route = createFileRoute("/")({
   head: () => pageHead("Worldison Ecosystem", "Worldison is an integrated services company delivering HSE, environmental, cleaning, fumigation, security, training, and consultancy."),
@@ -30,7 +31,7 @@ const why = [
 const academyPoints = ["Browse and register for courses online", "Secure online payment", "Download verifiable digital certificates", "QR-code certificate verification"];
 
 function Index() {
-  const homeCourses = ordered(courses, ["Industrial-Cleaning-Service", "hse-level-1", "hse-level-2"]);
+  const { courses, error, loading } = usePublishedCourses();
   return (
     <>
       {/* Hero */}
@@ -139,8 +140,11 @@ function Index() {
               <Link to="/verify-certificate" className={`${btn.ghostDark} px-8`}><QrCode className="size-4" />Verify a Certificate</Link>
             </div>
           </div>
-          <div className="space-y-4 text-foreground">
-            {homeCourses.map((c) => <CourseCard key={c.slug} c={c} />)}
+          <div className="space-y-4 text-foreground" aria-live="polite">
+            {loading ? <p className="text-sm text-brand-dark-foreground/75">Loading current courses…</p> : null}
+            {error ? <p role="alert" className="text-sm text-brand-dark-foreground/75">Course catalogue is temporarily unavailable.</p> : null}
+            {!loading && !error && courses.length === 0 ? <p className="text-sm text-brand-dark-foreground/75">No courses are available right now.</p> : null}
+            {courses.slice(0, 3).map((c) => <CourseCard key={c.id} c={c} />)}
           </div>
         </Container>
       </section>

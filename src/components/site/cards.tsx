@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { ArrowRight, Clock, Users } from "lucide-react";
-import type { Course, Service } from "@/lib/content";
+import type { Service } from "@/lib/content";
+import { courseFee, coursePath, courseSummary, type AcademyCourse } from "@/lib/academy-api";
 import { serviceIcons } from "./icons";
 import { LinkArrow } from "./ui";
 
@@ -24,26 +25,27 @@ export function ServiceCard({ s }: { s: Service }) {
   );
 }
 
-export function CourseCard({ c, clamp = false }: { c: Course; clamp?: boolean }) {
+export function CourseCard({ c, clamp = false }: { c: AcademyCourse; clamp?: boolean }) {
+  const summary = courseSummary(c.description);
+  const lessonCount = Number(c.lesson_count);
   return (
-    <Link to="/academy/$slug" params={{ slug: c.slug }}
+    <Link to={coursePath(c)}
       className="group flex flex-col overflow-hidden rounded-xl border border-border bg-card shadow-xs transition-shadow hover:shadow-md">
       <div className="relative aspect-[16/10] overflow-hidden">
-        <img src={c.image} alt={c.title} loading="lazy" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" />
-        <span className="absolute top-3 left-3 rounded-md bg-accent px-2 py-0.5 text-xs font-semibold text-accent-foreground">{c.category}</span>
-        <span className="absolute top-3 right-3 rounded-md bg-card px-2 py-0.5 text-xs font-semibold text-foreground">{c.level}</span>
+        <img src={c.thumbnail_url} alt={c.title} loading="lazy" className="size-full object-cover transition-transform duration-500 group-hover:scale-105" />
+        <span className="absolute top-3 left-3 rounded-md bg-accent px-2 py-0.5 text-xs font-semibold text-accent-foreground">{c.category_name || "Course"}</span>
       </div>
       <div className="flex flex-1 flex-col p-5">
         <h3 className="font-bold leading-snug text-foreground">{c.title}</h3>
-        <p className={`mt-2 flex-1 text-sm text-muted-foreground ${clamp ? "line-clamp-2" : ""}`}>{c.subtitle}</p>
-        <div className="mt-4 flex items-center gap-4 text-xs text-muted-foreground">
-          <span className="flex items-center gap-1.5"><Clock className="size-3.5" />{c.duration}</span>
-          <span className="flex items-center gap-1.5"><Users className="size-3.5" />{c.seats} seats</span>
+        <p className={`mt-2 flex-1 text-sm text-muted-foreground ${clamp ? "line-clamp-2" : ""}`}>{summary}</p>
+        <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted-foreground">
+          {c.instructor_name && <span className="flex items-center gap-1.5"><Users className="size-3.5" />{c.instructor_name}</span>}
+          <span className="flex items-center gap-1.5"><Clock className="size-3.5" />{Number.isFinite(lessonCount) ? `${lessonCount} lessons` : "Course details"}</span>
         </div>
         <div className="mt-4 flex items-end justify-between border-t border-border pt-4">
           <div>
             <p className="text-xs text-muted-foreground">Course fee</p>
-            <p className="font-heading text-lg font-bold text-foreground">{c.fee}</p>
+            <p className="font-heading text-lg font-bold text-foreground">{courseFee(c)}</p>
           </div>
           <span className="inline-flex items-center gap-1 text-sm font-semibold text-accent">View <ArrowRight className="size-4" /></span>
         </div>
