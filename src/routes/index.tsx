@@ -46,7 +46,7 @@ function Index() {
               Worldison is an integrated services company delivering HSE, environmental, cleaning, fumigation, security, training, and consultancy — backed by a digital ecosystem that keeps every project transparent and accountable.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link to="/request-service" className={`${btn.green} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
+              <Link to="/request-service" search={{ service: undefined }} className={`${btn.green} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
               <Link to="/services" className={`${btn.outline} px-8`}>Explore Services</Link>
             </div>
             <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-muted-foreground">
@@ -137,7 +137,7 @@ function Index() {
             </ul>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link to="/academy" className={`${btn.green} px-8`}>Browse Courses <ArrowRight className="size-4" /></Link>
-              <Link to="/verify-certificate" className={`${btn.ghostDark} px-8`}><QrCode className="size-4" />Verify a Certificate</Link>
+              <Link to="/register" className={`${btn.ghostDark} px-8`}><GraduationCap className="size-4" />Get Started</Link>
             </div>
           </div>
           <div className="space-y-4 text-foreground" aria-live="polite">
@@ -157,7 +157,7 @@ function Index() {
             <h2 className="mt-6 text-3xl font-bold sm:text-4xl">Ready to work with a partner who delivers?</h2>
             <p className="mx-auto mt-4 max-w-xl opacity-90">Tell us about your project or service requirement. Our team will respond within one business day with a tailored proposal.</p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link to="/request-service" className={`${btn.dark} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
+              <Link to="/request-service" search={{ service: undefined }} className={`${btn.dark} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
               <Link to="/contact" className="inline-flex items-center rounded-md bg-accent-foreground/15 px-8 py-2.5 text-sm font-semibold hover:bg-accent-foreground/25">Contact Us</Link>
             </div>
           </div>

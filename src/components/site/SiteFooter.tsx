@@ -10,7 +10,7 @@ const quickLinks = [
   ["Projects", "/projects"], ["Knowledge Centre", "/knowledge-centre"], ["Worldison Academy", "/academy"], ["Verify Certificate", "/verify-certificate"],
   ["Request a Service", "/request-service"], ["Contact Us", "/contact"], ["Service Assistant", "/assistant"],
 ] as const;
-const portals = [["LMS Dashboard", "/admin/dashboard.php"], ["Login", "/login.php"], ["Register", "/register.php"]] as const;
+const portals = [["Student Portal", "/student"], ["Instructor Portal", "/instructor"], ["Admin Dashboard", "/admin"], ["Dashboard", "/student"], ["Login", "/login"], ["Register", "/register"]] as const;
 
 export function SiteFooter() {
   return (
@@ -67,7 +67,7 @@ export function SiteFooter() {
         <div className="mt-12 border-t border-brand-dark-border pt-6">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2 text-sm">
             <LogIn className="size-4 text-accent" />
-            {portals.map(([l, href]) => (<a key={l} href={href} className="text-brand-dark-foreground/80 hover:text-accent">{l}</a>))}
+            {portals.map(([l, to]) => (<Link key={l} to={to} className="text-brand-dark-foreground/80 hover:text-accent">{l}</Link>))}
           </div>
           <div className="mt-4 flex flex-col gap-3 text-xs text-brand-dark-muted sm:flex-row sm:items-center sm:justify-between">
             <p>© 2026 Worldison Integrated Services. All rights reserved.</p>

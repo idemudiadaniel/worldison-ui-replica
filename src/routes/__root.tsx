@@ -16,6 +16,7 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { Toaster } from "@/components/ui/sonner";
+import { AuthProvider } from "@/lib/portal/auth-context";
 
 // Pages that render without the site header and footer, as on the original.
 const BARE_PATHS = ["/login", "/register", "/forgot-password", "/staff", "/student", "/instructor", "/admin"];
@@ -135,6 +136,7 @@ function RootComponent() {
 
   return (
     <QueryClientProvider client={queryClient}>
+      <AuthProvider>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
       {bare ? (
         <Outlet />
@@ -148,6 +150,7 @@ function RootComponent() {
         </div>
       )}
       <Toaster />
+      </AuthProvider>
     </QueryClientProvider>
   );
 }

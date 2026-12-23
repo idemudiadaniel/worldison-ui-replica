@@ -1,7 +1,9 @@
 import { useState } from "react";
+import { useQuery } from "@tanstack/react-query";
 import { BookOpen, DollarSign, Star, Users, X } from "lucide-react";
 import { Badge, Panel, Progress, StatCard, Table, statusTone, td } from "./widgets";
-import { instructorCourses, roster, submissions } from "@/lib/portal-mock";
+import { roster, submissions } from "@/lib/portal-mock";
+import { academyCourseService } from "@/lib/portal/course-service";
 import { btn } from "@/components/site/ui";
 import { cn } from "@/lib/utils";
 
@@ -19,16 +21,19 @@ export function InstructorOverview() {
   );
 }
 
-export function InstructorCourses({ compact = false }: { compact?: boolean }) {
+export function InstructorCourses({ compact = false, onEdit, onCreate }: { compact?: boolean; onEdit?: (id: number) => void; onCreate?: () => void }) {
+  const coursesQuery = useQuery({ queryKey: ["portal", "courses", "mine"], queryFn: () => academyCourseService.list() });
+  const courses = coursesQuery.data?.data ?? [];
   return (
-    <Panel title="My courses" action={!compact && <button className={cn(btn.green, "px-4 py-2")}>New course</button>}>
-      <ul className="space-y-4">{instructorCourses.map((c) => (
-        <li key={c.title} className="rounded-lg border border-border p-4">
-          <div className="flex flex-wrap items-center justify-between gap-2"><p className="font-semibold text-foreground">{c.title}</p><Badge tone={statusTone(c.status)}>{c.status}</Badge></div>
-          <p className="mt-1 text-xs text-muted-foreground">{c.students} students · {c.rating ? `★ ${c.rating}` : "No ratings yet"}</p>
-          <div className="mt-3 flex items-center gap-3"><Progress value={c.completion} /><span className="text-xs font-semibold">{c.completion}%</span></div>
-          {!compact && <div className="mt-3 flex gap-3 text-sm font-semibold"><button className="text-accent">Edit content</button><button className="text-muted-foreground hover:text-foreground">View roster</button></div>}
-        </li>))}</ul>
+    <Panel title="My courses" action={!compact && <button onClick={onCreate} className={cn(btn.green, "px-4 py-2")}>New course</button>}>
+      {coursesQuery.isLoading ? <p className="py-6 text-sm text-muted-foreground">Loading courses…</p> : coursesQuery.isError ? <p role="alert" className="py-6 text-sm text-destructive">Could not load courses. Sign in with an instructor account.</p> : courses.length === 0 ? <p className="py-6 text-sm text-muted-foreground">No courses yet. Create a course to start building your catalogue.</p> : (
+        <ul className="space-y-4">{courses.map((course) => (
+          <li key={course.id} className="rounded-lg border border-border p-4">
+            <div className="flex flex-wrap items-center justify-between gap-2"><p className="font-semibold text-foreground">{course.title}</p><Badge tone={statusTone(course.status)}>{course.status}</Badge></div>
+            <p className="mt-1 text-xs text-muted-foreground">{course.category || "Uncategorized"} · {course.lesson_count ?? 0} lessons · {course.type === "paid" ? `₦${Number(course.price).toLocaleString("en-NG")}` : "Free"}{course.price_status === "pending" ? " · price approval pending" : ""}</p>
+            {!compact && <div className="mt-3 flex gap-3 text-sm font-semibold"><button onClick={() => onEdit?.(course.id)} className="text-accent">Edit course</button></div>}
+          </li>))}</ul>
+      )}
     </Panel>
   );
 }

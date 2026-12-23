@@ -3,8 +3,10 @@ import { useState } from "react";
 import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, Clock, GraduationCap, LockKeyhole, UserRound } from "lucide-react";
 import { Container, PageHero, Pill, btn } from "@/components/site/ui";
 import { useAcademyCourse } from "@/hooks/use-academy-courses";
-import { courseFee, courseSummary, enrollInFreeCourse, learningPath, type AcademyCourse } from "@/lib/academy-api";
+import { courseFee, courseSummary, learningPath, type AcademyCourse } from "@/lib/academy-api";
 import { pageHead } from "@/lib/site";
+import { learningService } from "@/lib/portal/learning-service";
+import { useAuth } from "@/lib/portal/auth-context";
 
 export const Route = createFileRoute("/academy/$slug/")({
   head: ({ params }) => pageHead(params.slug.replaceAll("-", " "), "Course details, available lessons, and enrollment through Worldison Academy."),
@@ -14,6 +16,7 @@ export const Route = createFileRoute("/academy/$slug/")({
 function CourseDetail() {
   const { slug } = Route.useParams();
   const { course, error, loading, retry } = useAcademyCourse(slug);
+  const { user } = useAuth();
   const [enrolling, setEnrolling] = useState(false);
   const [enrollmentError, setEnrollmentError] = useState("");
 
@@ -36,14 +39,14 @@ function CourseDetail() {
   const enrolled = course.isEnrolled === true;
   const lessons = course.lessons ?? [];
   const firstLessonId = lessons[0]?.id;
-  const learningLink = firstLessonId ? learningPath(firstLessonId) : "/admin/dashboard.php";
+  const learningLink = firstLessonId ? learningPath(firstLessonId) : "/student";
   const courseId = course.id;
 
   async function enrollInCourse() {
     setEnrolling(true);
     setEnrollmentError("");
     try {
-      await enrollInFreeCourse(courseId);
+      await learningService.enroll(courseId);
       window.location.assign(learningLink);
     } catch (cause) {
       setEnrollmentError(cause instanceof Error ? cause.message : "Enrollment failed. Please try again.");
@@ -52,13 +55,14 @@ function CourseDetail() {
     }
   }
 
-  return <CoursePage course={course} enrolled={enrolled} learningLink={learningLink} enrolling={enrolling}
+  return <CoursePage course={course} enrolled={enrolled} authenticated={Boolean(user)} learningLink={learningLink} enrolling={enrolling}
     enrollmentError={enrollmentError} onEnroll={enrollInCourse} />;
 }
 
 function CoursePage({
   course,
   enrolled,
+  authenticated,
   learningLink,
   enrolling,
   enrollmentError,
@@ -66,6 +70,7 @@ function CoursePage({
 }: {
   course: AcademyCourse;
   enrolled: boolean;
+  authenticated: boolean;
   learningLink: string;
   enrolling: boolean;
   enrollmentError: string;
@@ -116,16 +121,16 @@ function CoursePage({
               {enrolled ? (
                 <a className={`${btn.green} w-full`} href={learningLink}>Start learning <ArrowRight className="size-4" /></a>
               ) : paid ? (
-                <a className={`${btn.green} w-full`} href={`/payment/checkout.php?course_id=${encodeURIComponent(course.id)}`}>Enroll and pay <ArrowRight className="size-4" /></a>
-              ) : course.isAuthenticated ? (
+                <button type="button" disabled className={`${btn.outline} w-full opacity-60`}>Paid checkout unavailable <ArrowRight className="size-4" /></button>
+              ) : authenticated ? (
                 <button type="button" className={`${btn.green} w-full`} disabled={enrolling} onClick={onEnroll}>
                   {enrolling ? "Enrolling…" : "Enroll for free"} <ArrowRight className="size-4" />
                 </button>
               ) : (
-                <a className={`${btn.green} w-full`} href="/login.php">Log in to enroll <ArrowRight className="size-4" /></a>
+                <Link className={`${btn.green} w-full`} to="/login">Log in to enroll <ArrowRight className="size-4" /></Link>
               )}
             </div>
-            {enrollmentError && <p className="mt-3 text-sm text-destructive" role="alert">{enrollmentError} <a className="underline" href="/login.php">Log in</a></p>}
+            {enrollmentError && <p className="mt-3 text-sm text-destructive" role="alert">{enrollmentError} <Link className="underline" to="/login">Log in</Link></p>}
             <ul className="mt-6 space-y-3 border-t border-border pt-5 text-sm text-muted-foreground">
               <li className="flex items-center gap-2"><CheckCircle2 className="size-4 text-accent" />Track progress in your LMS account</li>
               <li className="flex items-center gap-2"><CheckCircle2 className="size-4 text-accent" />Certificates remain in your account</li>

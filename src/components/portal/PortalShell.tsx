@@ -1,9 +1,10 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useNavigate } from "@tanstack/react-router";
 import { useState, type ReactNode } from "react";
 import type { LucideIcon } from "lucide-react";
 import { Bell, Eye, LogOut, Menu, X } from "lucide-react";
 import { Logo } from "@/components/site/SiteHeader";
 import { cn } from "@/lib/utils";
+import { useAuth } from "@/lib/portal/auth-context";
 
 export type PortalTab = { id: string; label: string; icon: LucideIcon };
 
@@ -20,6 +21,8 @@ export function PortalShell({ portal, user, tabs, tab, onTab, children }: {
   portal: string; user: { name: string; role: string }; tabs: PortalTab[]; tab?: string; onTab: (id: string) => void; children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);
+  const navigate = useNavigate();
+  const auth = useAuth();
   const current = (tabs.find((t) => t.id === tab) ?? tabs[0])!;
   const nav = (
     <nav className="flex flex-col gap-1 p-3">
@@ -35,7 +38,7 @@ export function PortalShell({ portal, user, tabs, tab, onTab, children }: {
   return (
     <div className="min-h-screen bg-muted/40">
       <div className="flex flex-wrap items-center gap-2 bg-accent px-4 py-2 text-xs font-medium text-accent-foreground">
-        <Eye className="size-3.5" /><span>UI preview — mock data, no sign-in.</span>
+        <Eye className="size-3.5" /><span>Authentication live; admin user management live; other portal data remains mock.</span>
         <span className="ml-auto flex flex-wrap gap-1">
           {PORTALS.map((p) => (
             <Link key={p.to} to={p.to} activeOptions={{ exact: true }} className="rounded px-2 py-0.5 hover:bg-white/15" activeProps={{ className: "bg-white/25 font-semibold" }}>{p.label}</Link>
@@ -46,7 +49,7 @@ export function PortalShell({ portal, user, tabs, tab, onTab, children }: {
         <aside className="sticky top-0 hidden h-screen w-64 shrink-0 flex-col bg-brand-dark text-brand-dark-foreground lg:flex">
           <div className="flex items-center gap-3 border-b border-brand-dark-border px-4 py-4"><Logo size={40} /><div><p className="font-bold">Worldison</p><p className="text-xs text-brand-dark-foreground/60">{portal}</p></div></div>
           {nav}
-          <Link to="/login" className="mt-auto flex items-center gap-3 border-t border-brand-dark-border px-6 py-4 text-sm text-brand-dark-foreground/75 hover:text-brand-dark-foreground"><LogOut className="size-4" />Log out</Link>
+          <button type="button" onClick={async () => { await auth.logout(); await navigate({ to: "/login" }); }} className="mt-auto flex items-center gap-3 border-t border-brand-dark-border px-6 py-4 text-sm text-brand-dark-foreground/75 hover:text-brand-dark-foreground"><LogOut className="size-4" />Log out</button>
         </aside>
         {open && (
           <div className="fixed inset-0 z-50 lg:hidden">

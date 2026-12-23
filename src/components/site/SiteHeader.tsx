@@ -29,9 +29,10 @@ export function SiteHeader() {
         </nav>
         <div className="hidden items-center gap-5 lg:flex">
           <Link to="/verify-certificate" className="text-[15px] font-medium text-foreground hover:text-accent">Verify Certificate</Link>
-          <a href="/login.php" className="text-[15px] font-medium text-foreground hover:text-accent">Log in</a>
-          <a href="/register.php" className="text-[15px] font-medium text-foreground hover:text-accent">Register</a>
-          <Link to="/request-service" className="rounded-md bg-accent px-3 py-2 text-[13px] font-semibold text-accent-foreground shadow-sm hover:bg-accent/90">Request a Service</Link>
+          <Link to="/login" className="text-[15px] font-medium text-foreground hover:text-accent">Log in</Link>
+          <Link to="/register" className="text-[15px] font-medium text-foreground hover:text-accent">Register</Link>
+          <Link to="/register" className="rounded-md bg-primary px-3 py-2 text-[13px] font-semibold text-primary-foreground shadow-sm">Get Started</Link>
+          <Link to="/request-service" search={{}} className="rounded-md bg-accent px-3 py-2 text-[13px] font-semibold text-accent-foreground shadow-sm hover:bg-accent/90">Request a Service</Link>
         </div>
         <button className="rounded-md p-2 lg:hidden" aria-label="Toggle menu" onClick={() => setOpen((o) => !o)}>
           {open ? <X className="size-6" /> : <Menu className="size-6" />}
@@ -49,9 +50,10 @@ export function SiteHeader() {
           </nav>
           <div className="flex flex-col gap-2 border-t border-border pt-3">
             <Link to="/verify-certificate" onClick={() => setOpen(false)} className="rounded-md border border-border px-3 py-2.5 text-center font-medium">Verify Certificate</Link>
-            <a href="/login.php" className="rounded-md border border-border px-3 py-2.5 text-center font-medium">Log in</a>
-            <a href="/register.php" className="rounded-md border border-border px-3 py-2.5 text-center font-medium">Register</a>
-            <Link to="/request-service" onClick={() => setOpen(false)} className="rounded-md bg-accent px-3 py-2.5 text-center font-semibold text-accent-foreground">Request a Service</Link>
+            <Link to="/login" onClick={() => setOpen(false)} className="rounded-md border border-border px-3 py-2.5 text-center font-medium">Log in</Link>
+            <Link to="/register" onClick={() => setOpen(false)} className="rounded-md border border-border px-3 py-2.5 text-center font-medium">Register</Link>
+            <Link to="/register" onClick={() => setOpen(false)} className="rounded-md bg-primary px-3 py-2.5 text-center font-semibold text-primary-foreground">Get Started</Link>
+            <Link to="/request-service" search={{}} onClick={() => setOpen(false)} className="rounded-md bg-accent px-3 py-2.5 text-center font-semibold text-accent-foreground">Request a Service</Link>
           </div>
         </div>
       )}

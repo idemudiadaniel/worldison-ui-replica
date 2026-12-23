@@ -35,7 +35,7 @@ function ServicesPage() {
         <Container className="max-w-2xl">
           <h2 className="text-3xl font-bold">Need a service not listed here?</h2>
           <p className="mt-4 text-muted-foreground">We offer bespoke solutions tailored to your specific operational requirements. Get in touch to discuss your needs.</p>
-          <Link to="/request-service" className={`${btn.green} mt-8 px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
+          <Link to="/request-service" search={{ service: undefined } className={`${btn.green} mt-8 px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
         </Container>
       </section>
     </>

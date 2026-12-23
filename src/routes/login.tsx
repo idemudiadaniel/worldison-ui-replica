@@ -1,8 +1,8 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { PhpRedirect } from "@/components/site/PhpRedirect";
+import { AuthCard } from "@/components/site/AuthCard";
 import { pageHead } from "@/lib/site";
 
 export const Route = createFileRoute("/login")({
   head: () => pageHead("Log in — Worldison", "Log in to your Worldison Academy account."),
-  component: () => <PhpRedirect href="/login.php" label="Worldison Academy login" />,
+  component: () => <AuthCard mode="login" />,
 });

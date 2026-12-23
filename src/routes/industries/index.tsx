@@ -22,7 +22,7 @@ export const Route = createFileRoute("/industries/")({
           <div className="mt-16 text-center">
             <h2 className="text-2xl font-bold">Need a service for your industry?</h2>
             <p className="mt-3 text-muted-foreground">Tell us about your operational requirements and we'll tailor a solution.</p>
-            <Link to="/request-service" className={`${btn.green} mt-6 px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
+            <Link to="/request-service" search={{ service: undefined }} className={`${btn.green} mt-6 px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
           </div>
         </Container>
       </section>

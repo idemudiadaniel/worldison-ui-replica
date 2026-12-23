@@ -22,7 +22,7 @@ export const Route = createFileRoute("/locations/")({
             <h2 className="text-2xl font-bold">Don't see your location?</h2>
             <p className="mx-auto mt-3 max-w-lg opacity-90">We may still be able to help. Contact us to confirm service availability in your area.</p>
             <div className="mt-6 flex flex-wrap justify-center gap-3">
-              <Link to="/request-service" className={`${btn.dark} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
+              <Link to="/request-service" search={{ service: undefined }} className={`${btn.dark} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
               <a href={PHONE_HREF} className="inline-flex items-center gap-2 rounded-md bg-accent-foreground/15 px-8 py-2.5 text-sm font-semibold"><Phone className="size-4" />{PHONE}</a>
             </div>
           </div>

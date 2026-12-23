@@ -100,7 +100,7 @@ export function coursePath(course: Pick<AcademyCourse, "id" | "slug">) {
 }
 
 export function learningPath(lessonId: number) {
-  return `/admin/watch_lesson.php?id=${encodeURIComponent(lessonId)}`;
+  return `/student?tab=lesson&lesson=${encodeURIComponent(lessonId)}`;
 }
 
 export function courseFee(course: Pick<AcademyCourse, "price" | "type">) {

@@ -1,25 +1,34 @@
 import { useEffect, useState } from "react";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "@tanstack/react-router";
 import { Award, BookOpen, CalendarDays, CheckCircle2, ChevronLeft, ChevronRight, Circle, Clock, Download, FileText, Megaphone, PlayCircle, ShieldCheck, Trophy, X } from "lucide-react";
 import { Badge, Panel, Progress, StatCard, statusTone } from "./widgets";
 import { announcements, certificates, enrolments, questions, schedule, student, syllabus } from "@/lib/portal-mock";
 import { btn } from "@/components/site/ui";
 import { cn } from "@/lib/utils";
+import { learningService } from "@/lib/portal/learning-service";
+import { useAuth } from "@/lib/portal/auth-context";
 
 export function StudentOverview({ go }: { go: (t: string) => void }) {
+  const { user } = useAuth();
+  const learningQuery = useQuery({ queryKey: ["portal", "my-learning"], queryFn: () => learningService.myLearning() });
+  const items = learningQuery.data?.data ?? [];
+  const continueItem = items.find((item) => item.progress.percent < 100) ?? items[0];
+  const completedLessons = items.reduce((sum, item) => sum + item.progress.completed, 0);
+  const totalLessons = items.reduce((sum, item) => sum + item.progress.total, 0);
   return (
     <div className="space-y-6">
       <div className="rounded-xl hero-grid p-6 text-brand-dark-foreground">
         <p className="text-sm text-brand-dark-foreground/70">Welcome back,</p>
-        <h2 className="text-2xl font-bold">{student.name}</h2>
-        <p className="mt-1 text-sm text-brand-dark-foreground/70">Student ID: {student.id}</p>
-        <button onClick={() => go("lesson")} className={cn(btn.green, "mt-4")}><PlayCircle className="size-4" />Continue learning</button>
+        <h2 className="text-2xl font-bold">{user?.name || student.name}</h2>
+        <p className="mt-1 text-sm text-brand-dark-foreground/70">Account: {user?.email || "Student"}</p>
+        {continueItem && <button onClick={() => go("lesson")} className={cn(btn.green, "mt-4")}><PlayCircle className="size-4" />Continue learning</button>}
       </div>
       <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-4">
-        <StatCard icon={BookOpen} label="Enrolled courses" value="3" />
-        <StatCard icon={CheckCircle2} label="Lessons completed" value="32" note="of 52 total" />
-        <StatCard icon={Trophy} label="Average score" value="81%" />
-        <StatCard icon={Award} label="Certificates" value="2" />
+        <StatCard icon={BookOpen} label="Enrolled courses" value={learningQuery.isLoading ? "—" : String(items.length)} />
+        <StatCard icon={CheckCircle2} label="Lessons completed" value={learningQuery.isLoading ? "—" : String(completedLessons)} note={`of ${totalLessons} total`} />
+        <StatCard icon={Trophy} label="Completed courses" value={learningQuery.isLoading ? "—" : String(items.filter((item) => item.progress.completed_course).length)} />
+        <StatCard icon={Award} label="Certificates" value="2" note="Mock data" />
       </div>
       <div className="grid gap-6 xl:grid-cols-3">
         <Panel title="My courses" className="xl:col-span-2" action={<button onClick={() => go("courses")} className="text-sm font-semibold text-accent">View all</button>}>
@@ -42,13 +51,17 @@ export function StudentOverview({ go }: { go: (t: string) => void }) {
 }
 
 function CourseList({ go }: { go: (t: string) => void }) {
+  const learningQuery = useQuery({ queryKey: ["portal", "my-learning"], queryFn: () => learningService.myLearning() });
+  const items = learningQuery.data?.data ?? [];
+  if (learningQuery.isLoading) return <p className="py-6 text-sm text-muted-foreground">Loading enrolled courses…</p>;
+  if (learningQuery.isError) return <p role="alert" className="py-6 text-sm text-destructive">Could not load your learning courses.</p>;
+  if (items.length === 0) return <p className="py-6 text-sm text-muted-foreground">You are not enrolled in any courses yet.</p>;
   return (
-    <ul className="space-y-4">{enrolments.map((c) => (
-      <li key={c.slug} className="rounded-lg border border-border p-4">
-        <div className="flex flex-wrap items-center justify-between gap-2"><p className="font-semibold text-foreground">{c.title}</p><Badge tone={c.progress === 100 ? "green" : "amber"}>{c.progress === 100 ? "Completed" : "In Progress"}</Badge></div>
-        <p className="mt-1 text-xs text-muted-foreground">{c.done} / {c.lessons} lessons · Next: {c.next}</p>
-        <div className="mt-3 flex items-center gap-3"><Progress value={c.progress} /><span className="text-xs font-semibold text-foreground">{c.progress}%</span></div>
-        {c.progress < 100 && <button onClick={() => go("lesson")} className="mt-3 text-sm font-semibold text-accent">Resume →</button>}
+    <ul className="space-y-4">{items.map((item) => (
+      <li key={item.id} className="rounded-lg border border-border p-4">
+        <div className="flex flex-wrap items-center gap-3"><div className="flex size-12 items-center justify-center rounded-lg bg-accent-soft text-accent"><BookOpen className="size-5" /></div><div className="min-w-0 flex-1"><div className="flex flex-wrap items-center justify-between gap-2"><p className="font-semibold text-foreground">{item.course.title}</p><Badge tone={item.progress.completed_course ? "green" : "amber"}>{item.progress.completed_course ? "Completed" : "In Progress"}</Badge></div><p className="mt-1 text-xs text-muted-foreground">{item.progress.completed} / {item.progress.total} published lessons</p></div></div>
+        <div className="mt-3 flex items-center gap-3"><Progress value={item.progress.percent} /><span className="text-xs font-semibold text-foreground">{item.progress.percent}%</span></div>
+        <button onClick={() => go("lesson")} className="mt-3 text-sm font-semibold text-accent">{item.progress.percent === 100 ? "Review course →" : "Continue learning →"}</button>
       </li>))}</ul>
   );
 }
@@ -59,37 +72,70 @@ export function StudentCourses({ go }: { go: (t: string) => void }) {
 }
 
 export function StudentLesson() {
-  const flat = syllabus.flatMap((m, mi) => m.lessons.map((l, li) => ({ m: mi, l: li, title: l, done: li < m.done })));
-  const [idx, setIdx] = useState(flat.findIndex((x) => !x.done));
-  const [done, setDone] = useState<Set<number>>(new Set(flat.map((x, i) => (x.done ? i : -1)).filter((i) => i >= 0)));
-  const cur = flat[idx]!;
+  const queryClient = useQueryClient();
+  const [courseId, setCourseId] = useState<number | null>(null);
+  const [lessonId, setLessonId] = useState<number | null>(null);
+  const learningQuery = useQuery({ queryKey: ["portal", "my-learning"], queryFn: () => learningService.myLearning() });
+  const enrolled = learningQuery.data?.data ?? [];
+
+  useEffect(() => {
+    if (courseId === null && enrolled.length > 0) {
+      const item = enrolled.find((entry) => !entry.progress.completed_course) ?? enrolled[0]!;
+      setCourseId(item.course.id);
+    }
+  }, [courseId, enrolled]);
+
+  const courseQuery = useQuery({ queryKey: ["portal", "learning-course", courseId], queryFn: () => learningService.course(courseId!), enabled: !!courseId });
+  useEffect(() => {
+    if (lessonId === null && courseQuery.data?.data.resume_lesson_id) setLessonId(courseQuery.data.data.resume_lesson_id);
+  }, [lessonId, courseQuery.data]);
+
+  const lessonQuery = useQuery({ queryKey: ["portal", "learning-lesson", lessonId], queryFn: () => learningService.lesson(lessonId!), enabled: !!lessonId });
+  const completeMutation = useMutation({
+    mutationFn: () => learningService.completeLesson(lessonId!),
+    onSuccess: () => {
+      queryClient.invalidateQueries({ queryKey: ["portal", "learning-lesson", lessonId] });
+      queryClient.invalidateQueries({ queryKey: ["portal", "learning-course", courseId] });
+      queryClient.invalidateQueries({ queryKey: ["portal", "my-learning"] });
+    },
+  });
+
+  if (learningQuery.isLoading) return <Panel title="Course player"><p className="py-8 text-sm text-muted-foreground">Loading your courses…</p></Panel>;
+  if (learningQuery.isError) return <Panel title="Course player"><p role="alert" className="py-8 text-sm text-destructive">Could not load your enrolled courses.</p></Panel>;
+  if (enrolled.length === 0) return <Panel title="Course player"><p className="py-8 text-sm text-muted-foreground">Enroll in a published course to start learning.</p></Panel>;
+  if (courseQuery.isLoading || lessonQuery.isLoading) return <Panel title="Course player"><p className="py-8 text-sm text-muted-foreground">Loading course player…</p></Panel>;
+  if (courseQuery.isError || lessonQuery.isError) return <Panel title="Course player"><p role="alert" className="py-8 text-sm text-destructive">You do not have access to this course or the lesson could not be loaded.</p></Panel>;
+
+  const state = lessonQuery.data?.data;
+  if (!state) return <Panel title="Course player"><p className="py-8 text-sm text-muted-foreground">No published lessons are available for this course.</p></Panel>;
+  const lesson = state.lesson;
+  const youtubeMatch = lesson.video_url?.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([^?&]+)/);
+  const youtubeUrl = youtubeMatch ? `https://www.youtube.com/embed/${youtubeMatch[1]}` : null;
+
   return (
-    <div className="grid gap-6 xl:grid-cols-[1fr_340px]">
-      <div className="space-y-6">
-        <div className="flex aspect-video items-center justify-center rounded-xl bg-brand-dark text-brand-dark-foreground"><div className="text-center"><PlayCircle className="mx-auto size-16 text-accent" /><p className="mt-3 text-sm text-brand-dark-foreground/70">Video lesson</p></div></div>
-        <Panel>
-          <p className="text-xs font-semibold uppercase tracking-wide text-accent">HSE Level 3 · {syllabus[cur.m]!.module}</p>
-          <h2 className="mt-2 text-2xl font-bold text-foreground">{cur.title}</h2>
-          <div className="mt-4 space-y-3 text-sm leading-relaxed text-muted-foreground">
-            <p>Lesson notes appear here. This area holds the written content for each lesson, including key points, diagrams and examples.</p>
-            <ul className="list-disc space-y-1 pl-5"><li>Key learning objective one</li><li>Key learning objective two</li><li>Key learning objective three</li></ul>
-          </div>
-          <div className="mt-6"><p className="text-sm font-semibold text-foreground">Resources</p>
-            <div className="mt-2 flex flex-wrap gap-2">{["Lesson slides.pdf", "Worksheet.docx"].map((r) => <button key={r} className="inline-flex items-center gap-2 rounded-md border border-border px-3 py-1.5 text-sm hover:bg-muted"><FileText className="size-4 text-accent" />{r}<Download className="size-3.5" /></button>)}</div></div>
-          <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
-            <button disabled={idx === 0} onClick={() => setIdx(idx - 1)} className={cn(btn.outline, "disabled:opacity-50")}><ChevronLeft className="size-4" />Previous</button>
-            <button onClick={() => setDone(new Set(done).add(idx))} className={done.has(idx) ? btn.outline : btn.green}><CheckCircle2 className="size-4" />{done.has(idx) ? "Completed" : "Mark as complete"}</button>
-            <button disabled={idx === flat.length - 1} onClick={() => setIdx(idx + 1)} className={cn(btn.dark, "disabled:opacity-50")}>Next<ChevronRight className="size-4" /></button>
-          </div>
+    <div className="space-y-6">
+      <Panel title="Selected course"><select value={courseId ?? ""} onChange={(event) => { const next = Number(event.target.value); setCourseId(next); setLessonId(null); }} className="w-full max-w-xl rounded-md border border-border bg-background px-3 py-2 text-sm">{enrolled.map((item) => <option key={item.course.id} value={item.course.id}>{item.course.title}</option>)}</select></Panel>
+      <div className="grid gap-6 xl:grid-cols-[1fr_340px]">
+        <div className="space-y-6">
+          {youtubeUrl ? <iframe className="aspect-video w-full rounded-xl bg-brand-dark" src={youtubeUrl} title={lesson.title} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen /> : lesson.video_url ? <video className="aspect-video w-full rounded-xl bg-brand-dark" src={lesson.video_url} controls /> : <div className="flex aspect-video items-center justify-center rounded-xl bg-brand-dark text-brand-dark-foreground"><div className="text-center"><FileText className="mx-auto size-12 text-accent" /><p className="mt-3 text-sm text-brand-dark-foreground/70">Text lesson</p></div></div>}
+          <Panel>
+            <p className="text-xs font-semibold uppercase tracking-wide text-accent">{state.course.title}</p>
+            <h2 className="mt-2 text-2xl font-bold text-foreground">{lesson.title}</h2>
+            {lesson.description && <p className="mt-3 text-sm text-muted-foreground">{lesson.description}</p>}
+            {lesson.content && <div className="mt-4 text-sm leading-relaxed text-muted-foreground [&_p]:mb-3" dangerouslySetInnerHTML={{ __html: lesson.content }} />}
+            {lesson.attachments.length > 0 && <div className="mt-6"><p className="text-sm font-semibold text-foreground">Resources</p><div className="mt-2 flex flex-wrap gap-2">{lesson.attachments.map((resource) => <a key={resource.id} href={resource.url} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-md border border-border px-3 py-1.5 text-sm hover:bg-muted"><FileText className="size-4 text-accent" />{resource.file_name}<Download className="size-3.5" /></a>)}</div></div>}
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
+              <button disabled={!state.previous_lesson_id} onClick={() => state.previous_lesson_id && setLessonId(state.previous_lesson_id)} className={cn(btn.outline, "disabled:opacity-50")}><ChevronLeft className="size-4" />Previous</button>
+              <button disabled={lesson.completed || completeMutation.isPending} onClick={() => completeMutation.mutate()} className={lesson.completed ? btn.outline : btn.green}><CheckCircle2 className="size-4" />{completeMutation.isPending ? "Saving…" : lesson.completed ? "Completed" : "Mark as complete"}</button>
+              <button disabled={!state.next_lesson_id} onClick={() => state.next_lesson_id && setLessonId(state.next_lesson_id)} className={cn(btn.dark, "disabled:opacity-50")}>Next<ChevronRight className="size-4" /></button>
+            </div>
+          </Panel>
+        </div>
+        <Panel title="Course content" action={<span className="text-xs text-muted-foreground">{state.progress.completed}/{state.progress.total}</span>}>
+          <div className="mb-4"><Progress value={state.progress.percent} /><p className="mt-1 text-xs text-muted-foreground">{state.progress.percent}% complete</p></div>
+          <div className="space-y-4">{state.curriculum.map((section) => <div key={section.id ?? "general"}><p className="text-sm font-semibold text-foreground">{section.title}</p><ul className="mt-2 space-y-1">{section.lessons.map((item) => <li key={item.id}><button onClick={() => setLessonId(item.id)} className={cn("flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm", item.id === lesson.id ? "bg-accent-soft font-semibold text-accent" : "text-muted-foreground hover:bg-muted")}>{item.completed ? <CheckCircle2 className="size-4 shrink-0 text-accent" /> : <Circle className="size-4 shrink-0" />}{item.title}</button></li>)}</ul></div>)}</div>
         </Panel>
       </div>
-      <Panel title="Course content" action={<span className="text-xs text-muted-foreground">{done.size}/{flat.length}</span>}>
-        <div className="space-y-4">{syllabus.map((m, mi) => (
-          <div key={m.module}><p className="text-sm font-semibold text-foreground">{m.module}</p>
-            <ul className="mt-2 space-y-1">{m.lessons.map((l, li) => { const i = flat.findIndex((x) => x.m === mi && x.l === li); return (
-              <li key={l}><button onClick={() => setIdx(i)} className={cn("flex w-full items-center gap-2 rounded-md px-2 py-1.5 text-left text-sm", i === idx ? "bg-accent-soft font-semibold text-accent" : "text-muted-foreground hover:bg-muted")}>
-                {done.has(i) ? <CheckCircle2 className="size-4 shrink-0 text-accent" /> : <Circle className="size-4 shrink-0" />}{l}</button></li>); })}</ul></div>))}</div>
-      </Panel>
     </div>
   );
 }

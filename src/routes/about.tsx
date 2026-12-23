@@ -73,7 +73,7 @@ function About() {
             <h2 className="text-3xl font-bold">Partner with a team that delivers</h2>
             <p className="mt-3 opacity-90">Let's discuss how Worldison can support your operations.</p>
             <div className="mt-8 flex flex-wrap justify-center gap-3">
-              <Link to="/request-service" className={`${btn.dark} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
+              <Link to="/request-service" search={{ service: undefined }} className={`${btn.dark} px-8`}>Request a Service <ArrowRight className="size-4" /></Link>
               <Link to="/contact" className="inline-flex items-center rounded-md bg-accent-foreground/15 px-8 py-2.5 text-sm font-semibold">Contact Us</Link>
             </div>
           </div>

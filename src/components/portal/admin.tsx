@@ -1,10 +1,13 @@
 import { useState } from "react";
+import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import { Activity, BookOpen, ClipboardList, GraduationCap, Users, X } from "lucide-react";
 import { Badge, Panel, StatCard, Table, statusTone, td } from "./widgets";
-import { activity, enrolmentTrend, instructorCourses, serviceRequests, users } from "@/lib/portal-mock";
+import { activity, enrolmentTrend, instructorCourses, serviceRequests } from "@/lib/portal-mock";
 import { FilterPills } from "@/components/site/FilterPills";
 import { btn } from "@/components/site/ui";
 import { cn } from "@/lib/utils";
+import { portalAdminUsersService } from "@/lib/portal/auth-service";
+import { academyCourseService } from "@/lib/portal/course-service";
 
 const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
@@ -59,23 +62,78 @@ export function AdminRequests() {
 
 export function AdminUsers() {
   const [role, setRole] = useState("All");
-  const rows = users.filter((u) => role === "All" || u.role === role);
+  const [search, setSearch] = useState("");
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [password, setPassword] = useState("");
+  const [newRoles, setNewRoles] = useState<string[]>(["student"]);
+  const queryClient = useQueryClient();
+  const usersQuery = useQuery({
+    queryKey: ["portal", "admin-users", role, search],
+    queryFn: () => portalAdminUsersService.list({ role: role === "All" ? undefined : role.toLowerCase(), search: search || undefined }),
+  });
+  const createMutation = useMutation({
+    mutationFn: () => portalAdminUsersService.create({ name, email, password, roles: newRoles }),
+    onSuccess: () => {
+      setName(""); setEmail(""); setPassword(""); setNewRoles(["student"]);
+      queryClient.invalidateQueries({ queryKey: ["portal", "admin-users"] });
+    },
+  });
+  const updateMutation = useMutation({
+    mutationFn: ({ id, roles }: { id: number; roles: string[] }) => portalAdminUsersService.update(id, { roles }),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ["portal", "admin-users"] }),
+  });
+  const deactivateMutation = useMutation({
+    mutationFn: (id: number) => portalAdminUsersService.deactivate(id),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ["portal", "admin-users"] }),
+  });
+
+  const rows = usersQuery.data?.data ?? [];
   return (
-    <Panel title="Users" action={<FilterPills size="sm" options={["All", "Student", "Instructor", "Staff", "Admin"]} value={role} onChange={setRole} />}>
-      <Table head={["Name", "Email", "Role", "Status", "Joined", ""]}>{rows.map((u) => (
-        <tr key={u.email}><td className={cn(td, "font-medium text-foreground")}>{u.name}</td><td className={cn(td, "text-muted-foreground")}>{u.email}</td>
-          <td className={td}><select defaultValue={u.role} className="rounded-md border border-border bg-background px-2 py-1 text-xs"><option>Student</option><option>Instructor</option><option>Staff</option><option>Admin</option></select></td>
-          <td className={td}><Badge tone={statusTone(u.status)}>{u.status}</Badge></td><td className={cn(td, "text-muted-foreground")}>{u.joined}</td><td className={td}><button className="text-sm font-semibold text-accent">Edit</button></td></tr>))}</Table>
-    </Panel>
+    <div className="space-y-6">
+      <Panel title="Create user">
+        <form className="grid gap-3 md:grid-cols-2" onSubmit={(event) => { event.preventDefault(); createMutation.mutate(); }}>
+          <input value={name} onChange={(event) => setName(event.target.value)} required placeholder="Full name" className="rounded-md border border-border bg-background px-3 py-2 text-sm" />
+          <input value={email} onChange={(event) => setEmail(event.target.value)} required type="email" placeholder="Email" className="rounded-md border border-border bg-background px-3 py-2 text-sm" />
+          <input value={password} onChange={(event) => setPassword(event.target.value)} required type="password" minLength={8} placeholder="Temporary password" className="rounded-md border border-border bg-background px-3 py-2 text-sm" />
+          <fieldset className="flex flex-wrap items-center gap-4 rounded-md border border-border px-3 py-2 text-sm">
+            <legend className="px-1 text-xs text-muted-foreground">Roles</legend>
+            {["student", "instructor", "admin"].map((item) => (
+              <label key={item} className="flex items-center gap-2 capitalize"><input type="checkbox" checked={newRoles.includes(item)} onChange={(event) => setNewRoles(event.target.checked ? [...newRoles, item] : newRoles.filter((roleName) => roleName !== item))} />{item}</label>
+            ))}
+          </fieldset>
+          <div className="md:col-span-2"><button disabled={createMutation.isPending || newRoles.length === 0} className={cn(btn.green, "px-4 py-2 disabled:opacity-60")}>{createMutation.isPending ? "Creating…" : "Create user"}</button></div>
+          {createMutation.isError && <p role="alert" className="text-sm text-destructive md:col-span-2">{createMutation.error instanceof Error ? createMutation.error.message : "Could not create user."}</p>}
+        </form>
+      </Panel>
+      <Panel title="Users" action={<div className="flex flex-wrap gap-2"><input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search users…" className="w-44 rounded-md border border-border bg-background px-3 py-1.5 text-sm" /><FilterPills size="sm" options={["All", "Student", "Instructor", "Admin"]} value={role} onChange={setRole} /></div>}>
+        {usersQuery.isLoading ? <p className="py-8 text-center text-sm text-muted-foreground">Loading users…</p> : usersQuery.isError ? <p className="py-8 text-center text-sm text-destructive">Could not load users. Confirm you are signed in as an admin.</p> : rows.length === 0 ? <p className="py-8 text-center text-sm text-muted-foreground">No users found.</p> : (
+          <Table head={["Name", "Email", "Roles", "Status", ""]}>{rows.map((user) => (
+            <tr key={user.id}><td className={cn(td, "font-medium text-foreground")}>{user.name}</td><td className={cn(td, "text-muted-foreground")}>{user.email}</td>
+              <td className={td}><select value={user.roles.includes("admin") ? "admin" : user.roles.includes("instructor") ? "instructor" : "student"} onChange={(event) => updateMutation.mutate({ id: user.id, roles: [event.target.value] })} className="rounded-md border border-border bg-background px-2 py-1 text-xs"><option value="student">Student</option><option value="instructor">Instructor</option><option value="admin">Admin</option></select></td>
+              <td className={td}><Badge tone={user.is_active ? "green" : "red"}>{user.is_active ? "Active" : "Deactivated"}</Badge></td><td className={td}>{user.is_active && <button disabled={deactivateMutation.isPending} onClick={() => deactivateMutation.mutate(user.id)} className="text-sm font-semibold text-red-600">Deactivate</button>}</td></tr>))}</Table>
+        )}
+      </Panel>
+    </div>
   );
 }
 
-export function AdminCourses() {
+export function AdminCourses({ onEdit, onCreate }: { onEdit?: (id: number) => void; onCreate?: () => void }) {
+  const queryClient = useQueryClient();
+  const coursesQuery = useQuery({ queryKey: ["portal", "courses", "admin"], queryFn: () => academyCourseService.list() });
+  const archiveMutation = useMutation({
+    mutationFn: (id: number) => academyCourseService.archive(id),
+    onSuccess: () => queryClient.invalidateQueries({ queryKey: ["portal", "courses"] }),
+  });
+  const courses = coursesQuery.data?.data ?? [];
   return (
-    <Panel title="Course catalogue" action={<button className={cn(btn.green, "px-4 py-2")}>Add course</button>}>
-      <Table head={["Course", "Students", "Completion", "Rating", "Status", ""]}>{instructorCourses.map((c) => (
-        <tr key={c.title}><td className={cn(td, "font-medium text-foreground")}>{c.title}</td><td className={td}>{c.students}</td><td className={td}>{c.completion}%</td><td className={td}>{c.rating || "—"}</td>
-          <td className={td}><Badge tone={statusTone(c.status)}>{c.status}</Badge></td><td className={td}><button className="text-sm font-semibold text-accent">Manage</button></td></tr>))}</Table>
+    <Panel title="Course catalogue" action={<button onClick={onCreate} className={cn(btn.green, "px-4 py-2")}>Add course</button>}>
+      {coursesQuery.isLoading ? <p className="py-8 text-sm text-muted-foreground">Loading courses…</p> : coursesQuery.isError ? <p role="alert" className="py-8 text-sm text-destructive">Could not load courses. Confirm you are signed in as an admin.</p> : courses.length === 0 ? <p className="py-8 text-sm text-muted-foreground">No courses have been created.</p> : (
+        <Table head={["Course", "Instructor", "Category", "Price", "Status", ""]}>{courses.map((course) => (
+          <tr key={course.id}><td className={cn(td, "font-medium text-foreground")}>{course.title}<p className="text-xs text-muted-foreground">{course.lesson_count ?? 0} lessons</p></td><td className={td}>{course.instructor_name}</td><td className={td}>{course.category || "—"}</td><td className={td}>{course.type === "paid" ? `₦${Number(course.price).toLocaleString("en-NG")}` : "Free"}{course.price_status === "pending" && <p className="text-xs text-amber-700">Approval pending</p>}</td>
+            <td className={td}><Badge tone={statusTone(course.status)}>{course.status}</Badge></td><td className={td}><div className="flex gap-3"><button onClick={() => onEdit?.(course.id)} className="text-sm font-semibold text-accent">Edit</button>{course.status !== "archived" && <button disabled={archiveMutation.isPending} onClick={() => archiveMutation.mutate(course.id)} className="text-sm font-semibold text-red-600">Archive</button>}</div></td></tr>))}</Table>
+      )}
+      {archiveMutation.isError && <p role="alert" className="mt-3 text-sm text-destructive">Could not archive course.</p>}
     </Panel>
   );
 }
